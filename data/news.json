@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-28T07:49:55.658Z",
-  "windowStart": "2026-11-21T07:49:55.658Z",
+  "fetchedAt": "2026-11-28T20:03:28.529Z",
+  "windowStart": "2026-11-21T20:03:28.529Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1115,
+      "points": 1143,
       "publishedAt": "2026-11-26T21:47:45.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
       "domain": "github.com",
-      "points": 1068,
+      "points": 1071,
       "publishedAt": "2026-11-25T01:19:26.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "LLM agents work for their parent companies, not for you",
       "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
       "domain": "michaelharley.net",
-      "points": 1032,
+      "points": 1033,
       "publishedAt": "2026-11-24T12:40:15.000Z"
     },
     {
@@ -51,6 +51,14 @@
       "publishedAt": "2026-11-22T21:01:16.000Z"
     },
     {
+      "objectID": "50663595",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "domain": "construct22.com",
+      "points": 727,
+      "publishedAt": "2026-11-27T06:44:34.000Z"
+    },
+    {
       "objectID": "50601525",
       "title": "Perplexity and Intelligence",
       "url": "https://openai.com/index/perplexity-and-intelligence",
@@ -59,19 +67,11 @@
       "publishedAt": "2026-11-22T17:06:27.000Z"
     },
     {
-      "objectID": "50663595",
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "domain": "construct22.com",
-      "points": 701,
-      "publishedAt": "2026-11-27T06:44:34.000Z"
-    },
-    {
       "objectID": "50647673",
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
-      "points": 681,
+      "points": 686,
       "publishedAt": "2026-11-25T21:18:02.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Much shorter version of GRH Lean verification from Anthropic",
       "url": "https://github.com/lsernau/grh-lean",
       "domain": "github.com",
-      "points": 564,
+      "points": 568,
       "publishedAt": "2026-11-25T21:48:10.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "domain": "twitter.com",
-      "points": 510,
+      "points": 511,
       "publishedAt": "2026-11-26T03:36:58.000Z"
     },
     {
@@ -103,7 +103,7 @@
       "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
       "url": "https://news.ycombinator.com/item?id=50630809",
       "domain": "news.ycombinator.com",
-      "points": 476,
+      "points": 477,
       "publishedAt": "2026-11-24T16:45:44.000Z"
     },
     {
@@ -127,7 +127,7 @@
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
       "domain": "techstackups.com",
-      "points": 420,
+      "points": 422,
       "publishedAt": "2026-11-26T09:44:23.000Z"
     },
     {
@@ -135,7 +135,7 @@
       "title": "VP ≠ VNP over Every Field",
       "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
       "domain": "github.com",
-      "points": 368,
+      "points": 369,
       "publishedAt": "2026-11-23T22:09:10.000Z"
     },
     {
@@ -151,7 +151,7 @@
       "title": "OpenAI may be in cost control mode",
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
       "domain": "micjm.com",
-      "points": 356,
+      "points": 358,
       "publishedAt": "2026-11-26T07:33:12.000Z"
     },
     {
@@ -159,7 +159,7 @@
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "domain": "openai.com",
-      "points": 356,
+      "points": 357,
       "publishedAt": "2026-11-24T21:02:22.000Z"
     },
     {
@@ -167,7 +167,7 @@
       "title": "US Air Force's cloud computing platform hacked",
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "domain": "news.sky.com",
-      "points": 343,
+      "points": 356,
       "publishedAt": "2026-11-27T12:54:11.000Z"
     }
   ]
