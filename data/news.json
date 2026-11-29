@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-29T07:28:38.246Z",
-  "windowStart": "2026-11-22T07:28:38.246Z",
+  "fetchedAt": "2026-11-29T20:31:30.014Z",
+  "windowStart": "2026-11-22T20:31:30.014Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1150,
+      "points": 1159,
       "publishedAt": "2026-11-26T21:47:45.000Z"
     },
     {
@@ -23,16 +23,8 @@
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
       "domain": "github.com",
-      "points": 1072,
+      "points": 1073,
       "publishedAt": "2026-11-25T01:19:26.000Z"
-    },
-    {
-      "objectID": "50597612",
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
-      "domain": "betterdatacenterproject.com",
-      "points": 1043,
-      "publishedAt": "2026-11-22T08:57:34.000Z"
     },
     {
       "objectID": "50627340",
@@ -55,23 +47,15 @@
       "title": "Group chat where your AI talks behind your back",
       "url": "https://construct22.com/",
       "domain": "construct22.com",
-      "points": 734,
+      "points": 736,
       "publishedAt": "2026-11-27T06:44:34.000Z"
-    },
-    {
-      "objectID": "50601525",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "domain": "openai.com",
-      "points": 721,
-      "publishedAt": "2026-11-22T17:06:27.000Z"
     },
     {
       "objectID": "50647673",
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
-      "points": 689,
+      "points": 691,
       "publishedAt": "2026-11-25T21:18:02.000Z"
     },
     {
@@ -79,7 +63,7 @@
       "title": "Much shorter version of GRH Lean verification from Anthropic",
       "url": "https://github.com/lsernau/grh-lean",
       "domain": "github.com",
-      "points": 569,
+      "points": 570,
       "publishedAt": "2026-11-25T21:48:10.000Z"
     },
     {
@@ -87,7 +71,7 @@
       "title": "Rumors swirling that labs might have cracked Factoring in P",
       "url": "https://reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to",
       "domain": "reddit.com",
-      "points": 515,
+      "points": 516,
       "publishedAt": "2026-11-25T15:08:44.000Z"
     },
     {
@@ -95,7 +79,7 @@
       "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "domain": "twitter.com",
-      "points": 512,
+      "points": 514,
       "publishedAt": "2026-11-26T03:36:58.000Z"
     },
     {
@@ -103,23 +87,15 @@
       "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
       "url": "https://news.ycombinator.com/item?id=50630809",
       "domain": "news.ycombinator.com",
-      "points": 478,
+      "points": 479,
       "publishedAt": "2026-11-24T16:45:44.000Z"
-    },
-    {
-      "objectID": "50601280",
-      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "url": "https://bjin.github.io/go-codegolf-benchmark",
-      "domain": "bjin.github.io",
-      "points": 468,
-      "publishedAt": "2026-11-22T16:44:48.000Z"
     },
     {
       "objectID": "50627836",
       "title": "Anthropic breaks below $83 IPO price",
       "url": "https://bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
       "domain": "bloomberg.com",
-      "points": 434,
+      "points": 435,
       "publishedAt": "2026-11-24T13:23:47.000Z"
     },
     {
@@ -139,19 +115,11 @@
       "publishedAt": "2026-11-23T22:09:10.000Z"
     },
     {
-      "objectID": "50599762",
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "url": "https://github.com/gulivan/worker755",
-      "domain": "github.com",
-      "points": 362,
-      "publishedAt": "2026-11-22T13:56:58.000Z"
-    },
-    {
       "objectID": "50666375",
       "title": "US Air Force's cloud computing platform hacked",
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "domain": "news.sky.com",
-      "points": 360,
+      "points": 363,
       "publishedAt": "2026-11-27T12:54:11.000Z"
     },
     {
@@ -159,7 +127,7 @@
       "title": "OpenAI may be in cost control mode",
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
       "domain": "micjm.com",
-      "points": 358,
+      "points": 359,
       "publishedAt": "2026-11-26T07:33:12.000Z"
     },
     {
@@ -169,6 +137,38 @@
       "domain": "openai.com",
       "points": 358,
       "publishedAt": "2026-11-24T21:02:22.000Z"
+    },
+    {
+      "objectID": "50630309",
+      "title": "Tidal bans AI-generated music",
+      "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
+      "domain": "variety.com",
+      "points": 337,
+      "publishedAt": "2026-11-24T16:12:38.000Z"
+    },
+    {
+      "objectID": "50657307",
+      "title": "Tracking Diseases Cured by AI",
+      "url": "https://diseasescuredbyai.com/",
+      "domain": "diseasescuredbyai.com",
+      "points": 326,
+      "publishedAt": "2026-11-26T17:16:41.000Z"
+    },
+    {
+      "objectID": "50676752",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "domain": "malspark.com",
+      "points": 317,
+      "publishedAt": "2026-11-28T11:57:04.000Z"
+    },
+    {
+      "objectID": "50624446",
+      "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+      "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+      "domain": "jayd.ml",
+      "points": 298,
+      "publishedAt": "2026-11-24T06:22:36.000Z"
     }
   ]
 }
