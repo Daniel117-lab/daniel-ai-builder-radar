@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-28T20:03:28.529Z",
-  "windowStart": "2026-11-21T20:03:28.529Z",
+  "fetchedAt": "2026-11-29T07:28:38.246Z",
+  "windowStart": "2026-11-22T07:28:38.246Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1143,
+      "points": 1150,
       "publishedAt": "2026-11-26T21:47:45.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
       "domain": "github.com",
-      "points": 1071,
+      "points": 1072,
       "publishedAt": "2026-11-25T01:19:26.000Z"
     },
     {
@@ -55,7 +55,7 @@
       "title": "Group chat where your AI talks behind your back",
       "url": "https://construct22.com/",
       "domain": "construct22.com",
-      "points": 727,
+      "points": 734,
       "publishedAt": "2026-11-27T06:44:34.000Z"
     },
     {
@@ -71,7 +71,7 @@
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
-      "points": 686,
+      "points": 689,
       "publishedAt": "2026-11-25T21:18:02.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Much shorter version of GRH Lean verification from Anthropic",
       "url": "https://github.com/lsernau/grh-lean",
       "domain": "github.com",
-      "points": 568,
+      "points": 569,
       "publishedAt": "2026-11-25T21:48:10.000Z"
     },
     {
@@ -87,7 +87,7 @@
       "title": "Rumors swirling that labs might have cracked Factoring in P",
       "url": "https://reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to",
       "domain": "reddit.com",
-      "points": 513,
+      "points": 515,
       "publishedAt": "2026-11-25T15:08:44.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "domain": "twitter.com",
-      "points": 511,
+      "points": 512,
       "publishedAt": "2026-11-26T03:36:58.000Z"
     },
     {
@@ -103,7 +103,7 @@
       "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
       "url": "https://news.ycombinator.com/item?id=50630809",
       "domain": "news.ycombinator.com",
-      "points": 477,
+      "points": 478,
       "publishedAt": "2026-11-24T16:45:44.000Z"
     },
     {
@@ -147,6 +147,14 @@
       "publishedAt": "2026-11-22T13:56:58.000Z"
     },
     {
+      "objectID": "50666375",
+      "title": "US Air Force's cloud computing platform hacked",
+      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "domain": "news.sky.com",
+      "points": 360,
+      "publishedAt": "2026-11-27T12:54:11.000Z"
+    },
+    {
       "objectID": "50652527",
       "title": "OpenAI may be in cost control mode",
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
@@ -159,16 +167,8 @@
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "domain": "openai.com",
-      "points": 357,
+      "points": 358,
       "publishedAt": "2026-11-24T21:02:22.000Z"
-    },
-    {
-      "objectID": "50666375",
-      "title": "US Air Force's cloud computing platform hacked",
-      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-      "domain": "news.sky.com",
-      "points": 356,
-      "publishedAt": "2026-11-27T12:54:11.000Z"
     }
   ]
 }
