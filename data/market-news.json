@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-29T20:31:32.643Z",
-  "windowStart": "2026-11-26T20:31:32.643Z",
+  "fetchedAt": "2026-11-30T08:24:19.894Z",
+  "windowStart": "2026-11-27T08:24:19.894Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,86 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879775-20261130.htm",
+      "title": "滬指本月升逾2%　創業板指數升逾半成",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879775-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-11-30T07:30:17.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879771-20261130.htm",
+      "title": "韓股收市急升逾6%　11月累跌近9%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879771-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-11-30T06:52:26.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879768-20261130.htm",
+      "title": "日股高收逾2%　重上6萬點以上　11月累跌逾5%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879768-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-11-30T06:48:37.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879766-20261130.htm",
+      "title": "台股升逾1800點收市　11月累計跌逾9%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879766-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-11-30T05:48:25.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879763-20261130.htm",
+      "title": "恒指下午初段升近200點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879763-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-11-30T05:12:19.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879754-20261130.htm",
+      "title": "港股3連升　恒指半日升175點　科指表現反覆",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879754-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-11-30T04:11:37.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879751-20261130.htm",
+      "title": "滬指半日升逾1%　創業板指數升近3%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879751-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-11-30T03:52:22.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879741-20261130.htm",
+      "title": "日股半日升逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879741-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-11-30T02:52:54.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879731-20261130.htm",
+      "title": "滬深股市初段偏軟　創業板指數跌逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879731-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-11-30T01:44:00.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879726-20261130.htm",
+      "title": "恒指競價時段升113點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879726-20261130.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-11-30T01:24:25.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1879565-20261128.htm",
       "title": "港股ADR與本港收市個別發展",
@@ -65,94 +145,6 @@
       "source": "香港電台財經新聞",
       "market": "hk",
       "publishedAt": "2026-11-27T08:34:56.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879499-20261127.htm",
-      "title": "滬股高收近4%　深證成指及創業板指數急升逾7%至近12%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879499-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-11-27T07:39:48.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879493-20261127.htm",
-      "title": "韓股高收逾4%　本周升近1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879493-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-11-27T06:52:05.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879490-20261127.htm",
-      "title": "日股高收逾1200點　本周累升約4%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879490-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-11-27T06:46:40.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879485-20261127.htm",
-      "title": "台股高收0.4%　本周累升近9.1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879485-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-11-27T06:14:04.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879482-20261127.htm",
-      "title": "滬深港股市下午升幅擴大　恒指升逾400點　科指升逾5%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879482-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-11-27T05:19:12.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879473-20261127.htm",
-      "title": "恒指半日升189點　科指升逾3%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879473-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-11-27T04:19:05.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879471-20261127.htm",
-      "title": "滬深股市造好　創業板半日升近4%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879471-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-11-27T03:42:14.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879465-20261127.htm",
-      "title": "日股半日升逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879465-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-11-27T02:49:55.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879452-20261127.htm",
-      "title": "滬深股市初段靠穩　創業板指數升逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879452-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-11-27T01:45:02.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879451-20261127.htm",
-      "title": "港股競價時段升36點",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879451-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-11-27T01:25:02.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879449-20261127.htm",
-      "title": "台股初段偏軟",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879449-20261127.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-11-27T01:21:54.000Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-29T20:31:30.014Z",
-  "windowStart": "2026-11-22T20:31:30.014Z",
+  "fetchedAt": "2026-11-30T08:24:19.307Z",
+  "windowStart": "2026-11-23T08:24:19.307Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1159,
+      "points": 1163,
       "publishedAt": "2026-11-26T21:47:45.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
       "domain": "github.com",
-      "points": 1073,
+      "points": 1075,
       "publishedAt": "2026-11-25T01:19:26.000Z"
     },
     {
@@ -31,23 +31,15 @@
       "title": "LLM agents work for their parent companies, not for you",
       "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
       "domain": "michaelharley.net",
-      "points": 1033,
+      "points": 1034,
       "publishedAt": "2026-11-24T12:40:15.000Z"
-    },
-    {
-      "objectID": "50603845",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "domain": "gpupartner.com",
-      "points": 782,
-      "publishedAt": "2026-11-22T21:01:16.000Z"
     },
     {
       "objectID": "50663595",
       "title": "Group chat where your AI talks behind your back",
       "url": "https://construct22.com/",
       "domain": "construct22.com",
-      "points": 736,
+      "points": 738,
       "publishedAt": "2026-11-27T06:44:34.000Z"
     },
     {
@@ -55,7 +47,7 @@
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
-      "points": 691,
+      "points": 692,
       "publishedAt": "2026-11-25T21:18:02.000Z"
     },
     {
@@ -71,7 +63,7 @@
       "title": "Rumors swirling that labs might have cracked Factoring in P",
       "url": "https://reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to",
       "domain": "reddit.com",
-      "points": 516,
+      "points": 517,
       "publishedAt": "2026-11-25T15:08:44.000Z"
     },
     {
@@ -79,7 +71,7 @@
       "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "domain": "twitter.com",
-      "points": 514,
+      "points": 516,
       "publishedAt": "2026-11-26T03:36:58.000Z"
     },
     {
@@ -103,8 +95,16 @@
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
       "domain": "techstackups.com",
-      "points": 422,
+      "points": 426,
       "publishedAt": "2026-11-26T09:44:23.000Z"
+    },
+    {
+      "objectID": "50691466",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "domain": "twitter.com",
+      "points": 408,
+      "publishedAt": "2026-11-29T19:54:02.000Z"
     },
     {
       "objectID": "50620102",
@@ -119,7 +119,7 @@
       "title": "US Air Force's cloud computing platform hacked",
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "domain": "news.sky.com",
-      "points": 363,
+      "points": 364,
       "publishedAt": "2026-11-27T12:54:11.000Z"
     },
     {
@@ -159,7 +159,7 @@
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
       "domain": "malspark.com",
-      "points": 317,
+      "points": 320,
       "publishedAt": "2026-11-28T11:57:04.000Z"
     },
     {
