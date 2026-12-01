@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T08:24:19.307Z",
-  "windowStart": "2026-11-23T08:24:19.307Z",
+  "fetchedAt": "2026-12-01T02:05:02.686Z",
+  "windowStart": "2026-11-24T02:05:02.686Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1163,
+      "points": 1171,
       "publishedAt": "2026-11-26T21:47:45.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
       "domain": "github.com",
-      "points": 1075,
+      "points": 1076,
       "publishedAt": "2026-11-25T01:19:26.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Group chat where your AI talks behind your back",
       "url": "https://construct22.com/",
       "domain": "construct22.com",
-      "points": 738,
+      "points": 741,
       "publishedAt": "2026-11-27T06:44:34.000Z"
     },
     {
@@ -47,8 +47,16 @@
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
-      "points": 692,
+      "points": 694,
       "publishedAt": "2026-11-25T21:18:02.000Z"
+    },
+    {
+      "objectID": "50691466",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "domain": "twitter.com",
+      "points": 639,
+      "publishedAt": "2026-11-29T19:54:02.000Z"
     },
     {
       "objectID": "50648050",
@@ -63,8 +71,16 @@
       "title": "Rumors swirling that labs might have cracked Factoring in P",
       "url": "https://reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to",
       "domain": "reddit.com",
-      "points": 517,
+      "points": 518,
       "publishedAt": "2026-11-25T15:08:44.000Z"
+    },
+    {
+      "objectID": "50701252",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "domain": "twitter.com",
+      "points": 516,
+      "publishedAt": "2026-11-30T15:41:36.000Z"
     },
     {
       "objectID": "50651117",
@@ -73,6 +89,14 @@
       "domain": "twitter.com",
       "points": 516,
       "publishedAt": "2026-11-26T03:36:58.000Z"
+    },
+    {
+      "objectID": "50699217",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "domain": "weights-as-code.pages.dev",
+      "points": 483,
+      "publishedAt": "2026-11-30T13:00:19.000Z"
     },
     {
       "objectID": "50630809",
@@ -95,31 +119,23 @@
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
       "domain": "techstackups.com",
-      "points": 426,
+      "points": 427,
       "publishedAt": "2026-11-26T09:44:23.000Z"
     },
     {
-      "objectID": "50691466",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "domain": "twitter.com",
-      "points": 408,
-      "publishedAt": "2026-11-29T19:54:02.000Z"
-    },
-    {
-      "objectID": "50620102",
-      "title": "VP ≠ VNP over Every Field",
-      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-      "domain": "github.com",
-      "points": 369,
-      "publishedAt": "2026-11-23T22:09:10.000Z"
+      "objectID": "50699609",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "domain": "darioamodei.com",
+      "points": 368,
+      "publishedAt": "2026-11-30T13:35:52.000Z"
     },
     {
       "objectID": "50666375",
       "title": "US Air Force's cloud computing platform hacked",
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "domain": "news.sky.com",
-      "points": 364,
+      "points": 365,
       "publishedAt": "2026-11-27T12:54:11.000Z"
     },
     {
@@ -153,22 +169,6 @@
       "domain": "diseasescuredbyai.com",
       "points": 326,
       "publishedAt": "2026-11-26T17:16:41.000Z"
-    },
-    {
-      "objectID": "50676752",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "domain": "malspark.com",
-      "points": 320,
-      "publishedAt": "2026-11-28T11:57:04.000Z"
-    },
-    {
-      "objectID": "50624446",
-      "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
-      "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
-      "domain": "jayd.ml",
-      "points": 298,
-      "publishedAt": "2026-11-24T06:22:36.000Z"
     }
   ]
 }
