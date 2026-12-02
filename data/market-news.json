@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T02:05:05.136Z",
-  "windowStart": "2026-11-28T02:05:05.136Z",
+  "fetchedAt": "2026-12-02T02:31:53.662Z",
+  "windowStart": "2026-11-29T02:31:53.662Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,78 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880006-20261202.htm",
+      "title": "內地股市初段上升　創業板指數升逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880006-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-02T01:40:30.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880001-20261202.htm",
+      "title": "港股競價時段跌165點　科指跌約0.6%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880001-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-02T01:25:01.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879994-20261202.htm",
+      "title": "台股初段升逾2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879994-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-02T01:12:57.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879991-20261202.htm",
+      "title": "韓股初段升近3%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879991-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-02T00:23:01.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879989-20261202.htm",
+      "title": "日股初段大升逾千點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879989-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-02T00:21:52.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879979-20261202.htm",
+      "title": "港股ADR普遍向下　建行及工行跌約0.4%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879979-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-01T22:20:41.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879978-20261202.htm",
+      "title": "美股延續升勢　道指升111點　納指高收逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879978-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-01T22:09:18.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879971-20261202.htm",
+      "title": "英法德股市高收逾0.7%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879971-20261202.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-01T21:13:04.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879954-20261201.htm",
+      "title": "美股初段靠穩",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879954-20261201.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-01T14:46:09.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1879873-20261201.htm",
       "title": "內地股市初段跌逾0.8%至近1.5%",

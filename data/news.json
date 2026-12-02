@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T02:05:02.686Z",
-  "windowStart": "2026-11-24T02:05:02.686Z",
+  "fetchedAt": "2026-12-02T02:31:53.184Z",
+  "windowStart": "2026-11-25T02:31:53.184Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,31 +15,23 @@
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1171,
+      "points": 1175,
       "publishedAt": "2026-11-26T21:47:45.000Z"
     },
     {
-      "objectID": "50637220",
-      "title": "The matrix multiplication exponent is nine fourths [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-      "domain": "github.com",
-      "points": 1076,
-      "publishedAt": "2026-11-25T01:19:26.000Z"
-    },
-    {
-      "objectID": "50627340",
-      "title": "LLM agents work for their parent companies, not for you",
-      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
-      "domain": "michaelharley.net",
-      "points": 1034,
-      "publishedAt": "2026-11-24T12:40:15.000Z"
+      "objectID": "50707834",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1",
+      "domain": "cirg.org",
+      "points": 801,
+      "publishedAt": "2026-11-30T22:55:32.000Z"
     },
     {
       "objectID": "50663595",
       "title": "Group chat where your AI talks behind your back",
       "url": "https://construct22.com/",
       "domain": "construct22.com",
-      "points": 741,
+      "points": 745,
       "publishedAt": "2026-11-27T06:44:34.000Z"
     },
     {
@@ -47,7 +39,7 @@
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
-      "points": 694,
+      "points": 695,
       "publishedAt": "2026-11-25T21:18:02.000Z"
     },
     {
@@ -55,32 +47,56 @@
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "domain": "twitter.com",
-      "points": 639,
+      "points": 646,
       "publishedAt": "2026-11-29T19:54:02.000Z"
+    },
+    {
+      "objectID": "50705136",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://crowdgpt.net/",
+      "domain": "crowdgpt.net",
+      "points": 587,
+      "publishedAt": "2026-11-30T19:48:01.000Z"
     },
     {
       "objectID": "50648050",
       "title": "Much shorter version of GRH Lean verification from Anthropic",
       "url": "https://github.com/lsernau/grh-lean",
       "domain": "github.com",
-      "points": 570,
+      "points": 571,
       "publishedAt": "2026-11-25T21:48:10.000Z"
+    },
+    {
+      "objectID": "50701252",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "domain": "scottaaronson.blog",
+      "points": 556,
+      "publishedAt": "2026-11-30T15:41:36.000Z"
+    },
+    {
+      "objectID": "50699609",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "domain": "darioamodei.com",
+      "points": 546,
+      "publishedAt": "2026-11-30T13:35:52.000Z"
+    },
+    {
+      "objectID": "50699217",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "domain": "weights-as-code.pages.dev",
+      "points": 528,
+      "publishedAt": "2026-11-30T13:00:19.000Z"
     },
     {
       "objectID": "50643065",
       "title": "Rumors swirling that labs might have cracked Factoring in P",
       "url": "https://reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to",
       "domain": "reddit.com",
-      "points": 518,
+      "points": 519,
       "publishedAt": "2026-11-25T15:08:44.000Z"
-    },
-    {
-      "objectID": "50701252",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "domain": "twitter.com",
-      "points": 516,
-      "publishedAt": "2026-11-30T15:41:36.000Z"
     },
     {
       "objectID": "50651117",
@@ -91,28 +107,12 @@
       "publishedAt": "2026-11-26T03:36:58.000Z"
     },
     {
-      "objectID": "50699217",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "domain": "weights-as-code.pages.dev",
-      "points": 483,
-      "publishedAt": "2026-11-30T13:00:19.000Z"
-    },
-    {
-      "objectID": "50630809",
-      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-      "url": "https://news.ycombinator.com/item?id=50630809",
-      "domain": "news.ycombinator.com",
-      "points": 479,
-      "publishedAt": "2026-11-24T16:45:44.000Z"
-    },
-    {
-      "objectID": "50627836",
-      "title": "Anthropic breaks below $83 IPO price",
-      "url": "https://bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-      "domain": "bloomberg.com",
-      "points": 435,
-      "publishedAt": "2026-11-24T13:23:47.000Z"
+      "objectID": "50716345",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "domain": "weli.dev",
+      "points": 445,
+      "publishedAt": "2026-12-01T15:41:50.000Z"
     },
     {
       "objectID": "50653477",
@@ -121,14 +121,6 @@
       "domain": "techstackups.com",
       "points": 427,
       "publishedAt": "2026-11-26T09:44:23.000Z"
-    },
-    {
-      "objectID": "50699609",
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "domain": "darioamodei.com",
-      "points": 368,
-      "publishedAt": "2026-11-30T13:35:52.000Z"
     },
     {
       "objectID": "50666375",
@@ -143,24 +135,8 @@
       "title": "OpenAI may be in cost control mode",
       "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
       "domain": "micjm.com",
-      "points": 359,
+      "points": 360,
       "publishedAt": "2026-11-26T07:33:12.000Z"
-    },
-    {
-      "objectID": "50634658",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "domain": "openai.com",
-      "points": 358,
-      "publishedAt": "2026-11-24T21:02:22.000Z"
-    },
-    {
-      "objectID": "50630309",
-      "title": "Tidal bans AI-generated music",
-      "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
-      "domain": "variety.com",
-      "points": 337,
-      "publishedAt": "2026-11-24T16:12:38.000Z"
     },
     {
       "objectID": "50657307",
@@ -169,6 +145,30 @@
       "domain": "diseasescuredbyai.com",
       "points": 326,
       "publishedAt": "2026-11-26T17:16:41.000Z"
+    },
+    {
+      "objectID": "50676752",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "domain": "malspark.com",
+      "points": 323,
+      "publishedAt": "2026-11-28T11:57:04.000Z"
+    },
+    {
+      "objectID": "50707904",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "domain": "github.com",
+      "points": 311,
+      "publishedAt": "2026-11-30T23:00:42.000Z"
+    },
+    {
+      "objectID": "50704063",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "domain": "openai.com",
+      "points": 308,
+      "publishedAt": "2026-11-30T18:49:06.000Z"
     }
   ]
 }
