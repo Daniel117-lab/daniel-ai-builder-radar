@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-02T02:31:53.184Z",
-  "windowStart": "2026-11-25T02:31:53.184Z",
+  "fetchedAt": "2026-12-03T07:22:13.409Z",
+  "windowStart": "2026-11-26T07:22:13.409Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
-      "points": 1175,
+      "points": 1179,
       "publishedAt": "2026-11-26T21:47:45.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "url": "https://cirg.org/statements/1",
       "domain": "cirg.org",
-      "points": 801,
+      "points": 809,
       "publishedAt": "2026-11-30T22:55:32.000Z"
     },
     {
@@ -31,23 +31,31 @@
       "title": "Group chat where your AI talks behind your back",
       "url": "https://construct22.com/",
       "domain": "construct22.com",
-      "points": 745,
+      "points": 747,
       "publishedAt": "2026-11-27T06:44:34.000Z"
     },
     {
-      "objectID": "50647673",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "domain": "theverge.com",
-      "points": 695,
-      "publishedAt": "2026-11-25T21:18:02.000Z"
+      "objectID": "50736464",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "domain": "lists.zx2c4.com",
+      "points": 683,
+      "publishedAt": "2026-12-02T21:26:00.000Z"
+    },
+    {
+      "objectID": "50735572",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://dwarkesh.com/p/no-internal-external-gap",
+      "domain": "dwarkesh.com",
+      "points": 683,
+      "publishedAt": "2026-12-02T20:28:54.000Z"
     },
     {
       "objectID": "50691466",
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "domain": "twitter.com",
-      "points": 646,
+      "points": 648,
       "publishedAt": "2026-11-29T19:54:02.000Z"
     },
     {
@@ -55,23 +63,15 @@
       "title": "CrowdGPT – A Collaboratively Trained AI",
       "url": "https://crowdgpt.net/",
       "domain": "crowdgpt.net",
-      "points": 587,
+      "points": 596,
       "publishedAt": "2026-11-30T19:48:01.000Z"
-    },
-    {
-      "objectID": "50648050",
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "url": "https://github.com/lsernau/grh-lean",
-      "domain": "github.com",
-      "points": 571,
-      "publishedAt": "2026-11-25T21:48:10.000Z"
     },
     {
       "objectID": "50701252",
       "title": "Cryptanalytic result from Anthropic: paper title leaked",
       "url": "https://scottaaronson.blog/?p=10405",
       "domain": "scottaaronson.blog",
-      "points": 556,
+      "points": 559,
       "publishedAt": "2026-11-30T15:41:36.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "We Must Pace the Frontier, Part 2",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "domain": "darioamodei.com",
-      "points": 546,
+      "points": 551,
       "publishedAt": "2026-11-30T13:35:52.000Z"
     },
     {
@@ -87,39 +87,39 @@
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://weights-as-code.pages.dev/",
       "domain": "weights-as-code.pages.dev",
-      "points": 528,
+      "points": 533,
       "publishedAt": "2026-11-30T13:00:19.000Z"
-    },
-    {
-      "objectID": "50643065",
-      "title": "Rumors swirling that labs might have cracked Factoring in P",
-      "url": "https://reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to",
-      "domain": "reddit.com",
-      "points": 519,
-      "publishedAt": "2026-11-25T15:08:44.000Z"
-    },
-    {
-      "objectID": "50651117",
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "domain": "twitter.com",
-      "points": 516,
-      "publishedAt": "2026-11-26T03:36:58.000Z"
     },
     {
       "objectID": "50716345",
       "title": "Anthropic suspended us in the busiest week of the year",
       "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
       "domain": "weli.dev",
-      "points": 445,
+      "points": 504,
       "publishedAt": "2026-12-01T15:41:50.000Z"
+    },
+    {
+      "objectID": "50729515",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "domain": "eugenrochko.com",
+      "points": 478,
+      "publishedAt": "2026-12-02T14:34:39.000Z"
+    },
+    {
+      "objectID": "50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "domain": "simonwillison.net",
+      "points": 451,
+      "publishedAt": "2026-12-02T01:56:11.000Z"
     },
     {
       "objectID": "50653477",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
       "domain": "techstackups.com",
-      "points": 427,
+      "points": 429,
       "publishedAt": "2026-11-26T09:44:23.000Z"
     },
     {
@@ -129,6 +129,14 @@
       "domain": "news.sky.com",
       "points": 365,
       "publishedAt": "2026-11-27T12:54:11.000Z"
+    },
+    {
+      "objectID": "50727922",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "domain": "zmievsa.org",
+      "points": 362,
+      "publishedAt": "2026-12-02T11:52:13.000Z"
     },
     {
       "objectID": "50652527",
@@ -159,16 +167,8 @@
       "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
       "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
       "domain": "github.com",
-      "points": 311,
+      "points": 313,
       "publishedAt": "2026-11-30T23:00:42.000Z"
-    },
-    {
-      "objectID": "50704063",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "domain": "openai.com",
-      "points": 308,
-      "publishedAt": "2026-11-30T18:49:06.000Z"
     }
   ]
 }
