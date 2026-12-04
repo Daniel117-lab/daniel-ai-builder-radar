@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T07:22:13.409Z",
-  "windowStart": "2026-11-26T07:22:13.409Z",
+  "fetchedAt": "2026-12-04T07:56:40.827Z",
+  "windowStart": "2026-11-27T07:56:40.827Z",
   "queries": [
     "AI",
     "LLM",
@@ -11,35 +11,11 @@
   ],
   "stories": [
     {
-      "objectID": "50660180",
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "domain": "janlukas.blog",
-      "points": 1179,
-      "publishedAt": "2026-11-26T21:47:45.000Z"
-    },
-    {
-      "objectID": "50707834",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1",
-      "domain": "cirg.org",
-      "points": 809,
-      "publishedAt": "2026-11-30T22:55:32.000Z"
-    },
-    {
-      "objectID": "50663595",
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "domain": "construct22.com",
-      "points": 747,
-      "publishedAt": "2026-11-27T06:44:34.000Z"
-    },
-    {
       "objectID": "50736464",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
-      "points": 683,
+      "points": 988,
       "publishedAt": "2026-12-02T21:26:00.000Z"
     },
     {
@@ -47,15 +23,23 @@
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://dwarkesh.com/p/no-internal-external-gap",
       "domain": "dwarkesh.com",
-      "points": 683,
+      "points": 862,
       "publishedAt": "2026-12-02T20:28:54.000Z"
+    },
+    {
+      "objectID": "50707834",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1",
+      "domain": "cirg.org",
+      "points": 812,
+      "publishedAt": "2026-11-30T22:55:32.000Z"
     },
     {
       "objectID": "50691466",
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "domain": "twitter.com",
-      "points": 648,
+      "points": 649,
       "publishedAt": "2026-11-29T19:54:02.000Z"
     },
     {
@@ -63,7 +47,7 @@
       "title": "CrowdGPT – A Collaboratively Trained AI",
       "url": "https://crowdgpt.net/",
       "domain": "crowdgpt.net",
-      "points": 596,
+      "points": 597,
       "publishedAt": "2026-11-30T19:48:01.000Z"
     },
     {
@@ -71,7 +55,7 @@
       "title": "Cryptanalytic result from Anthropic: paper title leaked",
       "url": "https://scottaaronson.blog/?p=10405",
       "domain": "scottaaronson.blog",
-      "points": 559,
+      "points": 561,
       "publishedAt": "2026-11-30T15:41:36.000Z"
     },
     {
@@ -79,15 +63,23 @@
       "title": "We Must Pace the Frontier, Part 2",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "domain": "darioamodei.com",
-      "points": 551,
+      "points": 553,
       "publishedAt": "2026-11-30T13:35:52.000Z"
+    },
+    {
+      "objectID": "50742477",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org/",
+      "domain": "ai-killchain.airwars.org",
+      "points": 539,
+      "publishedAt": "2026-12-03T08:18:38.000Z"
     },
     {
       "objectID": "50699217",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://weights-as-code.pages.dev/",
       "domain": "weights-as-code.pages.dev",
-      "points": 533,
+      "points": 534,
       "publishedAt": "2026-11-30T13:00:19.000Z"
     },
     {
@@ -95,7 +87,7 @@
       "title": "Anthropic suspended us in the busiest week of the year",
       "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
       "domain": "weli.dev",
-      "points": 504,
+      "points": 508,
       "publishedAt": "2026-12-01T15:41:50.000Z"
     },
     {
@@ -103,24 +95,40 @@
       "title": "Objections to \"AI\"",
       "url": "https://eugenrochko.com/robots",
       "domain": "eugenrochko.com",
-      "points": 478,
+      "points": 494,
       "publishedAt": "2026-12-02T14:34:39.000Z"
+    },
+    {
+      "objectID": "50754860",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "points": 484,
+      "publishedAt": "2026-12-04T00:55:48.000Z"
+    },
+    {
+      "objectID": "50740554",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "domain": "openai.com",
+      "points": 466,
+      "publishedAt": "2026-12-03T03:58:00.000Z"
     },
     {
       "objectID": "50724017",
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
       "domain": "simonwillison.net",
-      "points": 451,
+      "points": 465,
       "publishedAt": "2026-12-02T01:56:11.000Z"
     },
     {
-      "objectID": "50653477",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
-      "domain": "techstackups.com",
-      "points": 429,
-      "publishedAt": "2026-11-26T09:44:23.000Z"
+      "objectID": "50727922",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "domain": "zmievsa.org",
+      "points": 430,
+      "publishedAt": "2026-12-02T11:52:13.000Z"
     },
     {
       "objectID": "50666375",
@@ -129,30 +137,6 @@
       "domain": "news.sky.com",
       "points": 365,
       "publishedAt": "2026-11-27T12:54:11.000Z"
-    },
-    {
-      "objectID": "50727922",
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-      "domain": "zmievsa.org",
-      "points": 362,
-      "publishedAt": "2026-12-02T11:52:13.000Z"
-    },
-    {
-      "objectID": "50652527",
-      "title": "OpenAI may be in cost control mode",
-      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
-      "domain": "micjm.com",
-      "points": 360,
-      "publishedAt": "2026-11-26T07:33:12.000Z"
-    },
-    {
-      "objectID": "50657307",
-      "title": "Tracking Diseases Cured by AI",
-      "url": "https://diseasescuredbyai.com/",
-      "domain": "diseasescuredbyai.com",
-      "points": 326,
-      "publishedAt": "2026-11-26T17:16:41.000Z"
     },
     {
       "objectID": "50676752",
@@ -169,6 +153,22 @@
       "domain": "github.com",
       "points": 313,
       "publishedAt": "2026-11-30T23:00:42.000Z"
+    },
+    {
+      "objectID": "50704063",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "domain": "openai.com",
+      "points": 311,
+      "publishedAt": "2026-11-30T18:49:06.000Z"
+    },
+    {
+      "objectID": "50692564",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "domain": "github.com",
+      "points": 291,
+      "publishedAt": "2026-11-29T21:46:02.000Z"
     }
   ]
 }
