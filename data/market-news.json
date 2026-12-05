@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-04T20:51:33.565Z",
-  "windowStart": "2026-12-01T20:51:33.565Z",
+  "fetchedAt": "2026-12-05T07:47:13.048Z",
+  "windowStart": "2026-12-02T07:47:13.048Z",
   "markets": [
     {
       "id": "hk",
@@ -27,8 +27,32 @@
   ],
   "stories": [
     {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880385-20261205.htm",
+      "title": "港股美國預託證券個別發展",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880385-20261205.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-04T23:15:05.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880380-20261205.htm",
+      "title": "道指跌396點　納指挫近2.4%　Nvidia跌近8%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880380-20261205.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-04T22:11:45.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880378-20261205.htm",
+      "title": "英股再創新高　一度突破11000點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880378-20261205.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-04T21:40:38.000Z"
+    },
+    {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1880367-20261204.htm",
-      "title": "標指及納指初段跌近1%或以上　　Nvidia急挫逾7%",
+      "title": "標指及納指初段跌近1%或以上　Nvidia急挫逾7%",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1880367-20261204.htm",
       "source": "香港電台財經新聞",
       "market": "us",
@@ -257,70 +281,6 @@
       "source": "香港電台財經新聞",
       "market": "hk",
       "publishedAt": "2026-12-02T23:23:20.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880006-20261202.htm",
-      "title": "內地股市初段上升　創業板指數升逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880006-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-12-02T01:40:30.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880001-20261202.htm",
-      "title": "港股競價時段跌165點　科指跌約0.6%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880001-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-02T01:25:01.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879994-20261202.htm",
-      "title": "台股初段升逾2%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879994-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-02T01:12:57.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879991-20261202.htm",
-      "title": "韓股初段升近3%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879991-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-02T00:23:01.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879989-20261202.htm",
-      "title": "日股初段大升逾千點",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879989-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-02T00:21:52.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879979-20261202.htm",
-      "title": "港股ADR普遍向下　建行及工行跌約0.4%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879979-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-01T22:20:41.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879978-20261202.htm",
-      "title": "美股延續升勢　道指升111點　納指高收逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879978-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "us",
-      "publishedAt": "2026-12-01T22:09:18.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1879971-20261202.htm",
-      "title": "英法德股市高收逾0.7%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879971-20261202.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-01T21:13:04.000Z"
     }
   ]
 }

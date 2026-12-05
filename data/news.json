@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-04T20:51:33.018Z",
-  "windowStart": "2026-11-27T20:51:33.018Z",
+  "fetchedAt": "2026-12-05T07:47:12.364Z",
+  "windowStart": "2026-11-28T07:47:12.364Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
-      "points": 992,
+      "points": 998,
       "publishedAt": "2026-12-02T21:26:00.000Z"
     },
     {
@@ -23,15 +23,23 @@
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://dwarkesh.com/p/no-internal-external-gap",
       "domain": "dwarkesh.com",
-      "points": 874,
+      "points": 877,
       "publishedAt": "2026-12-02T20:28:54.000Z"
+    },
+    {
+      "objectID": "50762585",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "domain": "an.dywa.ng",
+      "points": 859,
+      "publishedAt": "2026-12-04T16:00:11.000Z"
     },
     {
       "objectID": "50754860",
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
-      "points": 822,
+      "points": 849,
       "publishedAt": "2026-12-04T00:55:48.000Z"
     },
     {
@@ -59,12 +67,28 @@
       "publishedAt": "2026-11-30T19:48:01.000Z"
     },
     {
+      "objectID": "50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "domain": "reddit.com",
+      "points": 589,
+      "publishedAt": "2026-12-04T13:35:38.000Z"
+    },
+    {
       "objectID": "50701252",
       "title": "Cryptanalytic result from Anthropic: paper title leaked",
       "url": "https://scottaaronson.blog/?p=10405",
       "domain": "scottaaronson.blog",
       "points": 564,
       "publishedAt": "2026-11-30T15:41:36.000Z"
+    },
+    {
+      "objectID": "50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
+      "domain": "noemamag.com",
+      "points": 553,
+      "publishedAt": "2026-12-04T07:24:44.000Z"
     },
     {
       "objectID": "50699609",
@@ -83,14 +107,6 @@
       "publishedAt": "2026-12-03T08:18:38.000Z"
     },
     {
-      "objectID": "50762585",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "domain": "an.dywa.ng",
-      "points": 545,
-      "publishedAt": "2026-12-04T16:00:11.000Z"
-    },
-    {
       "objectID": "50699217",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://weights-as-code.pages.dev/",
@@ -107,20 +123,28 @@
       "publishedAt": "2026-12-01T15:41:50.000Z"
     },
     {
-      "objectID": "50760520",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-      "domain": "reddit.com",
-      "points": 499,
-      "publishedAt": "2026-12-04T13:35:38.000Z"
-    },
-    {
       "objectID": "50729515",
       "title": "Objections to \"AI\"",
       "url": "https://eugenrochko.com/robots",
       "domain": "eugenrochko.com",
       "points": 497,
       "publishedAt": "2026-12-02T14:34:39.000Z"
+    },
+    {
+      "objectID": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc",
+      "domain": "echo.ls",
+      "points": 491,
+      "publishedAt": "2026-12-05T00:32:42.000Z"
+    },
+    {
+      "objectID": "50740554",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "domain": "openai.com",
+      "points": 472,
+      "publishedAt": "2026-12-03T03:58:00.000Z"
     },
     {
       "objectID": "50724017",
@@ -131,44 +155,20 @@
       "publishedAt": "2026-12-02T01:56:11.000Z"
     },
     {
-      "objectID": "50740554",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "domain": "openai.com",
-      "points": 469,
-      "publishedAt": "2026-12-03T03:58:00.000Z"
-    },
-    {
       "objectID": "50727922",
       "title": "The bitter lesson ate your AI factory",
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
       "domain": "zmievsa.org",
-      "points": 441,
+      "points": 445,
       "publishedAt": "2026-12-02T11:52:13.000Z"
-    },
-    {
-      "objectID": "50757517",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
-      "domain": "noemamag.com",
-      "points": 359,
-      "publishedAt": "2026-12-04T07:24:44.000Z"
     },
     {
       "objectID": "50756365",
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "domain": "futurism.com",
-      "points": 349,
+      "points": 362,
       "publishedAt": "2026-12-04T04:14:12.000Z"
-    },
-    {
-      "objectID": "50676752",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "domain": "malspark.com",
-      "points": 323,
-      "publishedAt": "2026-11-28T11:57:04.000Z"
     }
   ]
 }
