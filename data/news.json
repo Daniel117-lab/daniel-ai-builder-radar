@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T20:30:05.233Z",
-  "windowStart": "2026-11-28T20:30:05.233Z",
+  "fetchedAt": "2026-12-06T07:34:40.913Z",
+  "windowStart": "2026-11-29T07:34:40.913Z",
   "queries": [
     "AI",
     "LLM",
@@ -11,11 +11,19 @@
   ],
   "stories": [
     {
+      "objectID": "50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://anthropic.com/news/joint-statement-cryptography",
+      "domain": "anthropic.com",
+      "points": 1060,
+      "publishedAt": "2026-12-05T17:22:31.000Z"
+    },
+    {
       "objectID": "50736464",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
-      "points": 1000,
+      "points": 1001,
       "publishedAt": "2026-12-02T21:26:00.000Z"
     },
     {
@@ -23,7 +31,7 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
-      "points": 972,
+      "points": 986,
       "publishedAt": "2026-12-04T16:00:11.000Z"
     },
     {
@@ -31,7 +39,7 @@
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://dwarkesh.com/p/no-internal-external-gap",
       "domain": "dwarkesh.com",
-      "points": 880,
+      "points": 881,
       "publishedAt": "2026-12-02T20:28:54.000Z"
     },
     {
@@ -39,7 +47,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
-      "points": 864,
+      "points": 872,
       "publishedAt": "2026-12-04T00:55:48.000Z"
     },
     {
@@ -55,7 +63,7 @@
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc",
       "domain": "echo.ls",
-      "points": 787,
+      "points": 801,
       "publishedAt": "2026-12-05T00:32:42.000Z"
     },
     {
@@ -63,7 +71,7 @@
       "title": "Intellectual Debt After Generative AI",
       "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
       "domain": "noemamag.com",
-      "points": 671,
+      "points": 699,
       "publishedAt": "2026-12-04T07:24:44.000Z"
     },
     {
@@ -79,7 +87,7 @@
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
       "domain": "reddit.com",
-      "points": 610,
+      "points": 613,
       "publishedAt": "2026-12-04T13:35:38.000Z"
     },
     {
@@ -119,7 +127,7 @@
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://weights-as-code.pages.dev/",
       "domain": "weights-as-code.pages.dev",
-      "points": 534,
+      "points": 535,
       "publishedAt": "2026-11-30T13:00:19.000Z"
     },
     {
@@ -139,19 +147,11 @@
       "publishedAt": "2026-12-02T14:34:39.000Z"
     },
     {
-      "objectID": "50775641",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://anthropic.com/news/joint-statement-cryptography",
-      "domain": "anthropic.com",
-      "points": 494,
-      "publishedAt": "2026-12-05T17:22:31.000Z"
-    },
-    {
       "objectID": "50740554",
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "domain": "openai.com",
-      "points": 474,
+      "points": 475,
       "publishedAt": "2026-12-03T03:58:00.000Z"
     },
     {
@@ -159,7 +159,7 @@
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
       "domain": "simonwillison.net",
-      "points": 470,
+      "points": 472,
       "publishedAt": "2026-12-02T01:56:11.000Z"
     },
     {
