@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T07:34:40.913Z",
-  "windowStart": "2026-11-29T07:34:40.913Z",
+  "fetchedAt": "2026-12-06T20:31:48.782Z",
+  "windowStart": "2026-11-29T20:31:48.782Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://anthropic.com/news/joint-statement-cryptography",
       "domain": "anthropic.com",
-      "points": 1060,
+      "points": 1209,
       "publishedAt": "2026-12-05T17:22:31.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
-      "points": 1001,
+      "points": 1005,
       "publishedAt": "2026-12-02T21:26:00.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
-      "points": 986,
+      "points": 993,
       "publishedAt": "2026-12-04T16:00:11.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://dwarkesh.com/p/no-internal-external-gap",
       "domain": "dwarkesh.com",
-      "points": 881,
+      "points": 883,
       "publishedAt": "2026-12-02T20:28:54.000Z"
     },
     {
@@ -47,7 +47,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
-      "points": 872,
+      "points": 875,
       "publishedAt": "2026-12-04T00:55:48.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc",
       "domain": "echo.ls",
-      "points": 801,
+      "points": 811,
       "publishedAt": "2026-12-05T00:32:42.000Z"
     },
     {
@@ -71,23 +71,15 @@
       "title": "Intellectual Debt After Generative AI",
       "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
       "domain": "noemamag.com",
-      "points": 699,
+      "points": 713,
       "publishedAt": "2026-12-04T07:24:44.000Z"
-    },
-    {
-      "objectID": "50691466",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "domain": "twitter.com",
-      "points": 650,
-      "publishedAt": "2026-11-29T19:54:02.000Z"
     },
     {
       "objectID": "50760520",
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
       "domain": "reddit.com",
-      "points": 613,
+      "points": 620,
       "publishedAt": "2026-12-04T13:35:38.000Z"
     },
     {
@@ -119,7 +111,7 @@
       "title": "A fictional, and simplified, account of an AI-enabled attack",
       "url": "https://ai-killchain.airwars.org/",
       "domain": "ai-killchain.airwars.org",
-      "points": 547,
+      "points": 548,
       "publishedAt": "2026-12-03T08:18:38.000Z"
     },
     {
@@ -127,7 +119,7 @@
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://weights-as-code.pages.dev/",
       "domain": "weights-as-code.pages.dev",
-      "points": 535,
+      "points": 536,
       "publishedAt": "2026-11-30T13:00:19.000Z"
     },
     {
@@ -135,7 +127,7 @@
       "title": "Anthropic suspended us in the busiest week of the year",
       "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
       "domain": "weli.dev",
-      "points": 510,
+      "points": 511,
       "publishedAt": "2026-12-01T15:41:50.000Z"
     },
     {
@@ -143,7 +135,7 @@
       "title": "Objections to \"AI\"",
       "url": "https://eugenrochko.com/robots",
       "domain": "eugenrochko.com",
-      "points": 497,
+      "points": 498,
       "publishedAt": "2026-12-02T14:34:39.000Z"
     },
     {
@@ -151,7 +143,7 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "domain": "openai.com",
-      "points": 475,
+      "points": 476,
       "publishedAt": "2026-12-03T03:58:00.000Z"
     },
     {
@@ -163,11 +155,19 @@
       "publishedAt": "2026-12-02T01:56:11.000Z"
     },
     {
+      "objectID": "50783703",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "gist.github.com",
+      "points": 456,
+      "publishedAt": "2026-12-06T13:36:11.000Z"
+    },
+    {
       "objectID": "50727922",
       "title": "The bitter lesson ate your AI factory",
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
       "domain": "zmievsa.org",
-      "points": 448,
+      "points": 450,
       "publishedAt": "2026-12-02T11:52:13.000Z"
     }
   ]
