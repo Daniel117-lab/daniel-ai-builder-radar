@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T20:31:48.782Z",
-  "windowStart": "2026-11-29T20:31:48.782Z",
+  "fetchedAt": "2026-12-07T08:13:40.096Z",
+  "windowStart": "2026-11-30T08:13:40.096Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://anthropic.com/news/joint-statement-cryptography",
       "domain": "anthropic.com",
-      "points": 1209,
+      "points": 1228,
       "publishedAt": "2026-12-05T17:22:31.000Z"
     },
     {
@@ -31,15 +31,23 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
-      "points": 993,
+      "points": 997,
       "publishedAt": "2026-12-04T16:00:11.000Z"
+    },
+    {
+      "objectID": "50783703",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "gist.github.com",
+      "points": 920,
+      "publishedAt": "2026-12-06T13:36:11.000Z"
     },
     {
       "objectID": "50735572",
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://dwarkesh.com/p/no-internal-external-gap",
       "domain": "dwarkesh.com",
-      "points": 883,
+      "points": 884,
       "publishedAt": "2026-12-02T20:28:54.000Z"
     },
     {
@@ -47,8 +55,16 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
-      "points": 875,
+      "points": 880,
       "publishedAt": "2026-12-04T00:55:48.000Z"
+    },
+    {
+      "objectID": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc",
+      "domain": "echo.ls",
+      "points": 813,
+      "publishedAt": "2026-12-05T00:32:42.000Z"
     },
     {
       "objectID": "50707834",
@@ -59,19 +75,11 @@
       "publishedAt": "2026-11-30T22:55:32.000Z"
     },
     {
-      "objectID": "50768834",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc",
-      "domain": "echo.ls",
-      "points": 811,
-      "publishedAt": "2026-12-05T00:32:42.000Z"
-    },
-    {
       "objectID": "50757517",
       "title": "Intellectual Debt After Generative AI",
       "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
       "domain": "noemamag.com",
-      "points": 713,
+      "points": 721,
       "publishedAt": "2026-12-04T07:24:44.000Z"
     },
     {
@@ -79,7 +87,7 @@
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
       "domain": "reddit.com",
-      "points": 620,
+      "points": 622,
       "publishedAt": "2026-12-04T13:35:38.000Z"
     },
     {
@@ -103,7 +111,7 @@
       "title": "We Must Pace the Frontier, Part 2",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "domain": "darioamodei.com",
-      "points": 554,
+      "points": 555,
       "publishedAt": "2026-11-30T13:35:52.000Z"
     },
     {
@@ -151,23 +159,15 @@
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
       "domain": "simonwillison.net",
-      "points": 472,
+      "points": 473,
       "publishedAt": "2026-12-02T01:56:11.000Z"
-    },
-    {
-      "objectID": "50783703",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "domain": "gist.github.com",
-      "points": 456,
-      "publishedAt": "2026-12-06T13:36:11.000Z"
     },
     {
       "objectID": "50727922",
       "title": "The bitter lesson ate your AI factory",
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
       "domain": "zmievsa.org",
-      "points": 450,
+      "points": 451,
       "publishedAt": "2026-12-02T11:52:13.000Z"
     }
   ]
