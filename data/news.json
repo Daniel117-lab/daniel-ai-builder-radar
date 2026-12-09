@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T18:27:54.360Z",
-  "windowStart": "2026-12-01T18:27:54.360Z",
+  "fetchedAt": "2026-12-09T11:23:57.567Z",
+  "windowStart": "2026-12-02T11:23:57.567Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://anthropic.com/news/joint-statement-cryptography",
       "domain": "anthropic.com",
-      "points": 1254,
+      "points": 1258,
       "publishedAt": "2026-12-05T17:22:31.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "domain": "gist.github.com",
-      "points": 1125,
+      "points": 1141,
       "publishedAt": "2026-12-06T13:36:11.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
-      "points": 1008,
+      "points": 1009,
       "publishedAt": "2026-12-02T21:26:00.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
-      "points": 1005,
+      "points": 1006,
       "publishedAt": "2026-12-04T16:00:11.000Z"
     },
     {
@@ -47,7 +47,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
-      "points": 889,
+      "points": 890,
       "publishedAt": "2026-12-04T00:55:48.000Z"
     },
     {
@@ -55,7 +55,7 @@
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://dwarkesh.com/p/no-internal-external-gap",
       "domain": "dwarkesh.com",
-      "points": 885,
+      "points": 886,
       "publishedAt": "2026-12-02T20:28:54.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc",
       "domain": "echo.ls",
-      "points": 815,
+      "points": 817,
       "publishedAt": "2026-12-05T00:32:42.000Z"
     },
     {
@@ -71,7 +71,7 @@
       "title": "Intellectual Debt After Generative AI",
       "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
       "domain": "noemamag.com",
-      "points": 739,
+      "points": 740,
       "publishedAt": "2026-12-04T07:24:44.000Z"
     },
     {
@@ -91,11 +91,19 @@
       "publishedAt": "2026-12-06T22:53:09.000Z"
     },
     {
+      "objectID": "50812001",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "domain": "ibtimes.co.uk",
+      "points": 565,
+      "publishedAt": "2026-12-08T18:09:27.000Z"
+    },
+    {
       "objectID": "50742477",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
       "url": "https://ai-killchain.airwars.org/",
       "domain": "ai-killchain.airwars.org",
-      "points": 549,
+      "points": 550,
       "publishedAt": "2026-12-03T08:18:38.000Z"
     },
     {
@@ -103,32 +111,32 @@
       "title": "Objections to \"AI\"",
       "url": "https://eugenrochko.com/robots",
       "domain": "eugenrochko.com",
-      "points": 501,
+      "points": 502,
       "publishedAt": "2026-12-02T14:34:39.000Z"
-    },
-    {
-      "objectID": "50787397",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "domain": "reuters.com",
-      "points": 478,
-      "publishedAt": "2026-12-06T20:29:13.000Z"
-    },
-    {
-      "objectID": "50724017",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "domain": "simonwillison.net",
-      "points": 476,
-      "publishedAt": "2026-12-02T01:56:11.000Z"
     },
     {
       "objectID": "50796504",
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
-      "points": 470,
+      "points": 487,
       "publishedAt": "2026-12-07T15:39:06.000Z"
+    },
+    {
+      "objectID": "50810899",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "domain": "openrouter.ai",
+      "points": 484,
+      "publishedAt": "2026-12-08T17:00:16.000Z"
+    },
+    {
+      "objectID": "50787397",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "domain": "reuters.com",
+      "points": 479,
+      "publishedAt": "2026-12-06T20:29:13.000Z"
     },
     {
       "objectID": "50727922",
@@ -139,6 +147,14 @@
       "publishedAt": "2026-12-02T11:52:13.000Z"
     },
     {
+      "objectID": "50764475",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "domain": "spectrum.ieee.org",
+      "points": 410,
+      "publishedAt": "2026-12-04T18:03:19.000Z"
+    },
+    {
       "objectID": "50777628",
       "title": "Anthropic is not living up to its ideals",
       "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -147,28 +163,12 @@
       "publishedAt": "2026-12-05T20:43:01.000Z"
     },
     {
-      "objectID": "50764475",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "domain": "spectrum.ieee.org",
-      "points": 409,
-      "publishedAt": "2026-12-04T18:03:19.000Z"
-    },
-    {
-      "objectID": "50756365",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "domain": "futurism.com",
-      "points": 374,
-      "publishedAt": "2026-12-04T04:14:12.000Z"
-    },
-    {
-      "objectID": "50784182",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "domain": "twitter.com",
-      "points": 363,
-      "publishedAt": "2026-12-06T14:46:23.000Z"
+      "objectID": "50806994",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+      "domain": "blog.klabbet.com",
+      "points": 389,
+      "publishedAt": "2026-12-08T11:43:29.000Z"
     }
   ]
 }

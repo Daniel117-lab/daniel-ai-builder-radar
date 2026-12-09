@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T18:27:54.880Z",
-  "windowStart": "2026-12-05T18:27:54.880Z",
+  "fetchedAt": "2026-12-09T11:23:58.047Z",
+  "windowStart": "2026-12-06T11:23:58.047Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,86 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880893-20261209.htm",
+      "title": "港股收市跌109點　地產股沽壓大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880893-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-09T08:37:09.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880885-20261209.htm",
+      "title": "內地股市低收　創指跌逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880885-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-09T07:15:28.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880882-20261209.htm",
+      "title": "韓股收市跌約1.3%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880882-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-09T06:42:19.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880881-20261209.htm",
+      "title": "日股低收逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880881-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-09T06:38:49.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880879-20261209.htm",
+      "title": "台股低收約1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880879-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-09T06:26:16.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880866-20261209.htm",
+      "title": "港股下午初段跌約200點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880866-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-09T05:14:22.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880862-20261209.htm",
+      "title": "港股半日跌227點　華潤置地急挫近13%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880862-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-09T04:16:51.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880857-20261209.htm",
+      "title": "滬股半日跌約0.6%　創業板指數跌近2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880857-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-09T03:49:12.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880844-20261209.htm",
+      "title": "日股半日跌約1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880844-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-09T02:50:26.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880841-20261209.htm",
+      "title": "滬深股市初段向下",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880841-20261209.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-09T01:59:50.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1880793-20261208.htm",
       "title": "美股初段上升",
