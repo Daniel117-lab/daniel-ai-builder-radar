@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T11:23:58.047Z",
-  "windowStart": "2026-12-06T11:23:58.047Z",
+  "fetchedAt": "2026-12-10T03:02:03.009Z",
+  "windowStart": "2026-12-07T03:02:03.009Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,62 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880998-20261210.htm",
+      "title": "日股半日升幅收窄至281點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880998-20261210.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-10T02:39:13.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880990-20261210.htm",
+      "title": "滬深股市初段向上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880990-20261210.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-10T01:39:24.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880988-20261210.htm",
+      "title": "恒指競價時段跌94點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880988-20261210.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-10T01:29:29.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880982-20261210.htm",
+      "title": "台股初段升逾2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880982-20261210.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-10T01:04:48.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880978-20261210.htm",
+      "title": "日股初段升逾1%　韓股升逾3%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880978-20261210.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-10T00:10:56.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880961-20261210.htm",
+      "title": "港股美國預託證券個別發展",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880961-20261210.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-09T21:52:30.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880960-20261210.htm",
+      "title": "道指曾挫近590點　收市跌3點　納指升約0.2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880960-20261210.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-09T21:52:15.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1880893-20261209.htm",
       "title": "港股收市跌109點　地產股沽壓大",
@@ -217,14 +273,6 @@
       "source": "香港電台財經新聞",
       "market": "cn",
       "publishedAt": "2026-12-07T03:58:49.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880561-20261207.htm",
-      "title": "日股回吐早段升幅　失守6萬點關口",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880561-20261207.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-07T02:46:06.000Z"
     }
   ]
 }
