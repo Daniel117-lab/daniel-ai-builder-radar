@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-10T03:02:00.874Z",
-  "windowStart": "2026-12-03T03:02:00.874Z",
+  "fetchedAt": "2026-12-10T22:45:13.129Z",
+  "windowStart": "2026-12-03T22:45:13.129Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://anthropic.com/news/joint-statement-cryptography",
       "domain": "anthropic.com",
-      "points": 1260,
+      "points": 1261,
       "publishedAt": "2026-12-05T17:22:31.000Z"
     },
     {
@@ -23,8 +23,16 @@
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "domain": "gist.github.com",
-      "points": 1148,
+      "points": 1154,
       "publishedAt": "2026-12-06T13:36:11.000Z"
+    },
+    {
+      "objectID": "50826766",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "domain": "twitter.com",
+      "points": 1122,
+      "publishedAt": "2026-12-09T18:43:50.000Z"
     },
     {
       "objectID": "50762585",
@@ -43,6 +51,14 @@
       "publishedAt": "2026-12-04T00:55:48.000Z"
     },
     {
+      "objectID": "50822944",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "domain": "news.ycombinator.com",
+      "points": 838,
+      "publishedAt": "2026-12-09T14:23:33.000Z"
+    },
+    {
       "objectID": "50768834",
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc",
@@ -51,20 +67,28 @@
       "publishedAt": "2026-12-05T00:32:42.000Z"
     },
     {
-      "objectID": "50822944",
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "domain": "news.ycombinator.com",
-      "points": 749,
-      "publishedAt": "2026-12-09T14:23:33.000Z"
-    },
-    {
       "objectID": "50757517",
       "title": "Intellectual Debt After Generative AI",
       "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
       "domain": "noemamag.com",
-      "points": 745,
+      "points": 748,
       "publishedAt": "2026-12-04T07:24:44.000Z"
+    },
+    {
+      "objectID": "50828982",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "domain": "oaklandside.org",
+      "points": 724,
+      "publishedAt": "2026-12-09T21:16:45.000Z"
+    },
+    {
+      "objectID": "50810899",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "domain": "openrouter.ai",
+      "points": 627,
+      "publishedAt": "2026-12-08T17:00:16.000Z"
     },
     {
       "objectID": "50760520",
@@ -73,14 +97,6 @@
       "domain": "reddit.com",
       "points": 627,
       "publishedAt": "2026-12-04T13:35:38.000Z"
-    },
-    {
-      "objectID": "50810899",
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "domain": "openrouter.ai",
-      "points": 612,
-      "publishedAt": "2026-12-08T17:00:16.000Z"
     },
     {
       "objectID": "50788769",
@@ -95,48 +111,40 @@
       "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
       "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
       "domain": "ibtimes.co.uk",
-      "points": 588,
+      "points": 592,
       "publishedAt": "2026-12-08T18:09:27.000Z"
-    },
-    {
-      "objectID": "50742477",
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "url": "https://ai-killchain.airwars.org/",
-      "domain": "ai-killchain.airwars.org",
-      "points": 550,
-      "publishedAt": "2026-12-03T08:18:38.000Z"
-    },
-    {
-      "objectID": "50796504",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "domain": "news.ycombinator.com",
-      "points": 499,
-      "publishedAt": "2026-12-07T15:39:06.000Z"
-    },
-    {
-      "objectID": "50806994",
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-      "domain": "blog.klabbet.com",
-      "points": 497,
-      "publishedAt": "2026-12-08T11:43:29.000Z"
-    },
-    {
-      "objectID": "50813672",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "domain": "web.eecs.umich.edu",
-      "points": 496,
-      "publishedAt": "2026-12-08T19:57:30.000Z"
     },
     {
       "objectID": "50812260",
       "title": "I am curious about the anti-AI motivations",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "domain": "twitter.com",
-      "points": 493,
+      "points": 518,
       "publishedAt": "2026-12-08T18:25:27.000Z"
+    },
+    {
+      "objectID": "50806994",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+      "domain": "blog.klabbet.com",
+      "points": 509,
+      "publishedAt": "2026-12-08T11:43:29.000Z"
+    },
+    {
+      "objectID": "50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "points": 505,
+      "publishedAt": "2026-12-07T15:39:06.000Z"
+    },
+    {
+      "objectID": "50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "domain": "web.eecs.umich.edu",
+      "points": 504,
+      "publishedAt": "2026-12-08T19:57:30.000Z"
     },
     {
       "objectID": "50787397",
@@ -147,20 +155,12 @@
       "publishedAt": "2026-12-06T20:29:13.000Z"
     },
     {
-      "objectID": "50740554",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "domain": "openai.com",
-      "points": 477,
-      "publishedAt": "2026-12-03T03:58:00.000Z"
-    },
-    {
-      "objectID": "50828982",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
-      "domain": "oaklandside.org",
-      "points": 416,
-      "publishedAt": "2026-12-09T21:16:45.000Z"
+      "objectID": "50833479",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "domain": "sarajacobs.house.gov",
+      "points": 420,
+      "publishedAt": "2026-12-10T04:24:35.000Z"
     },
     {
       "objectID": "50764475",
