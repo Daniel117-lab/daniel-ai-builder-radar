@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-10T22:45:13.129Z",
-  "windowStart": "2026-12-03T22:45:13.129Z",
+  "fetchedAt": "2026-12-11T15:07:49.252Z",
+  "windowStart": "2026-12-04T15:07:49.252Z",
   "queries": [
     "AI",
     "LLM",
@@ -23,7 +23,7 @@
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "domain": "gist.github.com",
-      "points": 1154,
+      "points": 1158,
       "publishedAt": "2026-12-06T13:36:11.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
       "url": "https://twitter.com/i/trending/2130681329087906197",
       "domain": "twitter.com",
-      "points": 1122,
+      "points": 1138,
       "publishedAt": "2026-12-09T18:43:50.000Z"
     },
     {
@@ -39,23 +39,23 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
-      "points": 1007,
+      "points": 1009,
       "publishedAt": "2026-12-04T16:00:11.000Z"
     },
     {
-      "objectID": "50754860",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "domain": "drawsolve.com",
-      "points": 890,
-      "publishedAt": "2026-12-04T00:55:48.000Z"
+      "objectID": "50852005",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "domain": "impidev.substack.com",
+      "points": 919,
+      "publishedAt": "2026-12-11T12:28:05.000Z"
     },
     {
       "objectID": "50822944",
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
       "domain": "news.ycombinator.com",
-      "points": 838,
+      "points": 846,
       "publishedAt": "2026-12-09T14:23:33.000Z"
     },
     {
@@ -63,23 +63,31 @@
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc",
       "domain": "echo.ls",
-      "points": 817,
+      "points": 818,
       "publishedAt": "2026-12-05T00:32:42.000Z"
     },
     {
-      "objectID": "50757517",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
-      "domain": "noemamag.com",
-      "points": 748,
-      "publishedAt": "2026-12-04T07:24:44.000Z"
+      "objectID": "50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "points": 807,
+      "publishedAt": "2026-12-11T02:39:54.000Z"
+    },
+    {
+      "objectID": "50848787",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "domain": "trustmebrocertificateauthority.com",
+      "points": 766,
+      "publishedAt": "2026-12-11T05:00:21.000Z"
     },
     {
       "objectID": "50828982",
       "title": "After Oakland installed classroom air purifiers, kids missed less school",
       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
       "domain": "oaklandside.org",
-      "points": 724,
+      "points": 736,
       "publishedAt": "2026-12-09T21:16:45.000Z"
     },
     {
@@ -87,23 +95,15 @@
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "domain": "openrouter.ai",
-      "points": 627,
+      "points": 630,
       "publishedAt": "2026-12-08T17:00:16.000Z"
-    },
-    {
-      "objectID": "50760520",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-      "domain": "reddit.com",
-      "points": 627,
-      "publishedAt": "2026-12-04T13:35:38.000Z"
     },
     {
       "objectID": "50788769",
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "domain": "twitter.com",
-      "points": 601,
+      "points": 602,
       "publishedAt": "2026-12-06T22:53:09.000Z"
     },
     {
@@ -119,7 +119,7 @@
       "title": "I am curious about the anti-AI motivations",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "domain": "twitter.com",
-      "points": 518,
+      "points": 523,
       "publishedAt": "2026-12-08T18:25:27.000Z"
     },
     {
@@ -131,20 +131,20 @@
       "publishedAt": "2026-12-08T11:43:29.000Z"
     },
     {
+      "objectID": "50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "domain": "web.eecs.umich.edu",
+      "points": 507,
+      "publishedAt": "2026-12-08T19:57:30.000Z"
+    },
+    {
       "objectID": "50796504",
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
       "points": 505,
       "publishedAt": "2026-12-07T15:39:06.000Z"
-    },
-    {
-      "objectID": "50813672",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "domain": "web.eecs.umich.edu",
-      "points": 504,
-      "publishedAt": "2026-12-08T19:57:30.000Z"
     },
     {
       "objectID": "50787397",
@@ -159,16 +159,16 @@
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "domain": "sarajacobs.house.gov",
-      "points": 420,
+      "points": 440,
       "publishedAt": "2026-12-10T04:24:35.000Z"
     },
     {
-      "objectID": "50764475",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "domain": "spectrum.ieee.org",
+      "objectID": "50777628",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "domain": "lesswrong.com",
       "points": 410,
-      "publishedAt": "2026-12-04T18:03:19.000Z"
+      "publishedAt": "2026-12-05T20:43:01.000Z"
     }
   ]
 }

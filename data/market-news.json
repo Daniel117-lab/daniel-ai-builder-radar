@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-10T22:45:15.496Z",
-  "windowStart": "2026-12-07T22:45:15.496Z",
+  "fetchedAt": "2026-12-11T15:07:49.818Z",
+  "windowStart": "2026-12-08T15:07:49.818Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,62 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881221-20261211.htm",
+      "title": "美股早段變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881221-20261211.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-11T14:55:29.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881194-20261211.htm",
+      "title": "瑞銀：明年港股有望重上26000點　新股集資額排全球三甲",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881194-20261211.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-11T09:52:50.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881184-20261211.htm",
+      "title": "恒指跌幅收窄至197點收市　重磅金融股受壓",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881184-20261211.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-11T08:54:30.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881168-20261211.htm",
+      "title": "韓股挫逾半成收市",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881168-20261211.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-11T06:57:13.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881167-20261211.htm",
+      "title": "日股收市跌逾2000點　本周累跌約4%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881167-20261211.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-11T06:55:30.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881165-20261211.htm",
+      "title": "台股單日跌逾半成　全周跌超過10%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881165-20261211.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-11T06:20:57.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881157-20261211.htm",
+      "title": "港股下午初段跌約200點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881157-20261211.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-11T05:13:32.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1881102-20261211.htm",
       "title": "歐洲股市低收近1%或以上",
@@ -193,46 +249,6 @@
       "source": "香港電台財經新聞",
       "market": "cn",
       "publishedAt": "2026-12-09T01:59:50.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880793-20261208.htm",
-      "title": "美股初段上升",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880793-20261208.htm",
-      "source": "香港電台財經新聞",
-      "market": "us",
-      "publishedAt": "2026-12-08T14:59:59.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880749-20261208.htm",
-      "title": "港股高收200點　科指升逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880749-20261208.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-08T08:29:06.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880734-20261208.htm",
-      "title": "滬深股市收市升逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880734-20261208.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-12-08T07:12:50.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880731-20261208.htm",
-      "title": "韓股收市升2%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880731-20261208.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-08T06:58:54.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1880730-20261208.htm",
-      "title": "日股全日最高位收市　升逾0.6%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880730-20261208.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-08T06:57:36.000Z"
     }
   ]
 }
