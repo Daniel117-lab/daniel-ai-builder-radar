@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-11T15:07:49.252Z",
-  "windowStart": "2026-12-04T15:07:49.252Z",
+  "fetchedAt": "2026-12-12T09:35:09.906Z",
+  "windowStart": "2026-12-05T09:35:09.906Z",
   "queries": [
     "AI",
     "LLM",
@@ -10,6 +10,22 @@
     "Anthropic"
   ],
   "stories": [
+    {
+      "objectID": "50852005",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "domain": "impidev.substack.com",
+      "points": 1980,
+      "publishedAt": "2026-12-11T12:28:05.000Z"
+    },
+    {
+      "objectID": "50857431",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "domain": "openai.com",
+      "points": 1420,
+      "publishedAt": "2026-12-11T18:57:48.000Z"
+    },
     {
       "objectID": "50775641",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -23,7 +39,7 @@
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "domain": "gist.github.com",
-      "points": 1158,
+      "points": 1159,
       "publishedAt": "2026-12-06T13:36:11.000Z"
     },
     {
@@ -31,63 +47,47 @@
       "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
       "url": "https://twitter.com/i/trending/2130681329087906197",
       "domain": "twitter.com",
-      "points": 1138,
+      "points": 1147,
       "publishedAt": "2026-12-09T18:43:50.000Z"
-    },
-    {
-      "objectID": "50762585",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "domain": "an.dywa.ng",
-      "points": 1009,
-      "publishedAt": "2026-12-04T16:00:11.000Z"
-    },
-    {
-      "objectID": "50852005",
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "domain": "impidev.substack.com",
-      "points": 919,
-      "publishedAt": "2026-12-11T12:28:05.000Z"
-    },
-    {
-      "objectID": "50822944",
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "domain": "news.ycombinator.com",
-      "points": 846,
-      "publishedAt": "2026-12-09T14:23:33.000Z"
-    },
-    {
-      "objectID": "50768834",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc",
-      "domain": "echo.ls",
-      "points": 818,
-      "publishedAt": "2026-12-05T00:32:42.000Z"
-    },
-    {
-      "objectID": "50847856",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "domain": "twitter.com",
-      "points": 807,
-      "publishedAt": "2026-12-11T02:39:54.000Z"
     },
     {
       "objectID": "50848787",
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
-      "points": 766,
+      "points": 1118,
       "publishedAt": "2026-12-11T05:00:21.000Z"
+    },
+    {
+      "objectID": "50850418",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "domain": "openface.co",
+      "points": 955,
+      "publishedAt": "2026-12-11T08:57:01.000Z"
+    },
+    {
+      "objectID": "50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "points": 949,
+      "publishedAt": "2026-12-11T02:39:54.000Z"
+    },
+    {
+      "objectID": "50822944",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "domain": "news.ycombinator.com",
+      "points": 847,
+      "publishedAt": "2026-12-09T14:23:33.000Z"
     },
     {
       "objectID": "50828982",
       "title": "After Oakland installed classroom air purifiers, kids missed less school",
       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
       "domain": "oaklandside.org",
-      "points": 736,
+      "points": 742,
       "publishedAt": "2026-12-09T21:16:45.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "domain": "openrouter.ai",
-      "points": 630,
+      "points": 633,
       "publishedAt": "2026-12-08T17:00:16.000Z"
     },
     {
@@ -111,15 +111,23 @@
       "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
       "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
       "domain": "ibtimes.co.uk",
-      "points": 592,
+      "points": 593,
       "publishedAt": "2026-12-08T18:09:27.000Z"
+    },
+    {
+      "objectID": "50847550",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "domain": "twitter.com",
+      "points": 525,
+      "publishedAt": "2026-12-11T01:58:35.000Z"
     },
     {
       "objectID": "50812260",
       "title": "I am curious about the anti-AI motivations",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "domain": "twitter.com",
-      "points": 523,
+      "points": 525,
       "publishedAt": "2026-12-08T18:25:27.000Z"
     },
     {
@@ -127,7 +135,7 @@
       "title": "Local LLM development is here?",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
       "domain": "blog.klabbet.com",
-      "points": 509,
+      "points": 511,
       "publishedAt": "2026-12-08T11:43:29.000Z"
     },
     {
@@ -143,7 +151,7 @@
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
-      "points": 505,
+      "points": 507,
       "publishedAt": "2026-12-07T15:39:06.000Z"
     },
     {
@@ -159,16 +167,8 @@
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "domain": "sarajacobs.house.gov",
-      "points": 440,
+      "points": 445,
       "publishedAt": "2026-12-10T04:24:35.000Z"
-    },
-    {
-      "objectID": "50777628",
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "domain": "lesswrong.com",
-      "points": 410,
-      "publishedAt": "2026-12-05T20:43:01.000Z"
     }
   ]
 }
