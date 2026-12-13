@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-13T04:26:57.944Z",
-  "windowStart": "2026-12-10T04:26:57.944Z",
+  "fetchedAt": "2026-12-13T21:38:19.400Z",
+  "windowStart": "2026-12-10T21:38:19.400Z",
   "markets": [
     {
       "id": "hk",
@@ -121,22 +121,6 @@
       "source": "香港電台財經新聞",
       "market": "us",
       "publishedAt": "2026-12-10T21:55:02.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881085-20261210.htm",
-      "title": "美股初段個別發展",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881085-20261210.htm",
-      "source": "香港電台財經新聞",
-      "market": "us",
-      "publishedAt": "2026-12-10T14:49:24.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881041-20261210.htm",
-      "title": "港股全日窄幅波動　恒指跌18點收市",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881041-20261210.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-10T08:34:06.000Z"
     }
   ]
 }
