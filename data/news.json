@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-15T13:57:08.236Z",
-  "windowStart": "2026-12-08T13:57:08.236Z",
+  "fetchedAt": "2026-12-16T08:34:23.466Z",
+  "windowStart": "2026-12-09T08:34:23.466Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "domain": "impidev.substack.com",
-      "points": 2099,
+      "points": 2104,
       "publishedAt": "2026-12-11T12:28:05.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "domain": "openai.com",
-      "points": 1775,
+      "points": 1777,
       "publishedAt": "2026-12-11T18:57:48.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "domain": "openai.com",
-      "points": 1525,
+      "points": 1676,
       "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
-      "points": 1163,
+      "points": 1165,
       "publishedAt": "2026-12-11T05:00:21.000Z"
     },
     {
@@ -47,7 +47,7 @@
       "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
       "url": "https://twitter.com/i/trending/2130681329087906197",
       "domain": "twitter.com",
-      "points": 1158,
+      "points": 1159,
       "publishedAt": "2026-12-09T18:43:50.000Z"
     },
     {
@@ -55,7 +55,7 @@
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "domain": "openface.co",
-      "points": 1009,
+      "points": 1010,
       "publishedAt": "2026-12-11T08:57:01.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "domain": "twitter.com",
-      "points": 984,
+      "points": 987,
       "publishedAt": "2026-12-11T02:39:54.000Z"
     },
     {
@@ -71,7 +71,7 @@
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
       "domain": "news.ycombinator.com",
-      "points": 852,
+      "points": 853,
       "publishedAt": "2026-12-09T14:23:33.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
       "domain": "danshapiro.com",
-      "points": 785,
+      "points": 789,
       "publishedAt": "2026-12-12T06:09:21.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
       "domain": "mlq.ai",
-      "points": 701,
+      "points": 703,
       "publishedAt": "2026-12-12T21:18:38.000Z"
     },
     {
@@ -103,39 +103,23 @@
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 642,
+      "points": 670,
       "publishedAt": "2026-12-14T14:50:12.000Z"
-    },
-    {
-      "objectID": "50810899",
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "domain": "openrouter.ai",
-      "points": 639,
-      "publishedAt": "2026-12-08T17:00:16.000Z"
     },
     {
       "objectID": "50867875",
       "title": "The abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "domain": "github.com",
-      "points": 633,
+      "points": 634,
       "publishedAt": "2026-12-12T18:11:14.000Z"
-    },
-    {
-      "objectID": "50812001",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "domain": "ibtimes.co.uk",
-      "points": 594,
-      "publishedAt": "2026-12-08T18:09:27.000Z"
     },
     {
       "objectID": "50883914",
       "title": "Young viewers are losing interest in AI-made content",
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
       "domain": "kidscreen.com",
-      "points": 578,
+      "points": 585,
       "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
@@ -143,32 +127,48 @@
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "url": "https://twitter.com/echinaceous/status/2130878499208724658",
       "domain": "twitter.com",
-      "points": 543,
+      "points": 545,
       "publishedAt": "2026-12-11T01:58:35.000Z"
-    },
-    {
-      "objectID": "50812260",
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "domain": "twitter.com",
-      "points": 528,
-      "publishedAt": "2026-12-08T18:25:27.000Z"
-    },
-    {
-      "objectID": "50813672",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "domain": "web.eecs.umich.edu",
-      "points": 507,
-      "publishedAt": "2026-12-08T19:57:30.000Z"
     },
     {
       "objectID": "50879862",
       "title": "AI is writing the equivalent of the public internet every 15 days",
       "url": "https://sid.ai/research/llm-output-vs-human-text",
       "domain": "sid.ai",
-      "points": 448,
+      "points": 452,
       "publishedAt": "2026-12-13T19:06:06.000Z"
+    },
+    {
+      "objectID": "50833479",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "domain": "sarajacobs.house.gov",
+      "points": 448,
+      "publishedAt": "2026-12-10T04:24:35.000Z"
+    },
+    {
+      "objectID": "50905666",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "domain": "go.dev",
+      "points": 416,
+      "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "objectID": "50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "domain": "news.ycombinator.com",
+      "points": 373,
+      "publishedAt": "2026-12-11T15:57:15.000Z"
+    },
+    {
+      "objectID": "50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "domain": "twitter.com",
+      "points": 328,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     }
   ]
 }
