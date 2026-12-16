@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T08:34:23.466Z",
-  "windowStart": "2026-12-09T08:34:23.466Z",
+  "fetchedAt": "2026-12-16T21:04:39.590Z",
+  "windowStart": "2026-12-09T21:04:39.590Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "domain": "impidev.substack.com",
-      "points": 2104,
+      "points": 2105,
       "publishedAt": "2026-12-11T12:28:05.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "domain": "openai.com",
-      "points": 1676,
+      "points": 1688,
       "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
@@ -39,23 +39,15 @@
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
-      "points": 1165,
+      "points": 1166,
       "publishedAt": "2026-12-11T05:00:21.000Z"
-    },
-    {
-      "objectID": "50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "domain": "twitter.com",
-      "points": 1159,
-      "publishedAt": "2026-12-09T18:43:50.000Z"
     },
     {
       "objectID": "50850418",
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "domain": "openface.co",
-      "points": 1010,
+      "points": 1011,
       "publishedAt": "2026-12-11T08:57:01.000Z"
     },
     {
@@ -65,14 +57,6 @@
       "domain": "twitter.com",
       "points": 987,
       "publishedAt": "2026-12-11T02:39:54.000Z"
-    },
-    {
-      "objectID": "50822944",
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "domain": "news.ycombinator.com",
-      "points": 853,
-      "publishedAt": "2026-12-09T14:23:33.000Z"
     },
     {
       "objectID": "50863065",
@@ -95,7 +79,7 @@
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
       "domain": "mlq.ai",
-      "points": 703,
+      "points": 704,
       "publishedAt": "2026-12-12T21:18:38.000Z"
     },
     {
@@ -103,7 +87,7 @@
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 670,
+      "points": 676,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -123,12 +107,44 @@
       "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
+      "objectID": "50917761",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "domain": "radaibench.org",
+      "points": 555,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
+    },
+    {
       "objectID": "50847550",
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "url": "https://twitter.com/echinaceous/status/2130878499208724658",
       "domain": "twitter.com",
       "points": 545,
       "publishedAt": "2026-12-11T01:58:35.000Z"
+    },
+    {
+      "objectID": "50905666",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "domain": "go.dev",
+      "points": 507,
+      "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "objectID": "50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "domain": "krebsonsecurity.com",
+      "points": 486,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
+      "objectID": "50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "domain": "reuters.com",
+      "points": 462,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "objectID": "50879862",
@@ -143,32 +159,16 @@
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "domain": "sarajacobs.house.gov",
-      "points": 448,
+      "points": 449,
       "publishedAt": "2026-12-10T04:24:35.000Z"
-    },
-    {
-      "objectID": "50905666",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "domain": "go.dev",
-      "points": 416,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
       "objectID": "50854831",
       "title": "Ask HN: Technical books for learning AI?",
       "url": "https://news.ycombinator.com/item?id=50854831",
       "domain": "news.ycombinator.com",
-      "points": 373,
+      "points": 376,
       "publishedAt": "2026-12-11T15:57:15.000Z"
-    },
-    {
-      "objectID": "50894420",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "domain": "twitter.com",
-      "points": 328,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
     }
   ]
 }
