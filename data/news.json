@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T13:06:57.890Z",
-  "windowStart": "2026-12-10T13:06:57.890Z",
+  "fetchedAt": "2026-12-17T22:05:50.103Z",
+  "windowStart": "2026-12-10T22:05:50.103Z",
   "queries": [
     "AI",
     "LLM",
@@ -23,7 +23,7 @@
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "domain": "openai.com",
-      "points": 1778,
+      "points": 1779,
       "publishedAt": "2026-12-11T18:57:48.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "domain": "openai.com",
-      "points": 1693,
+      "points": 1697,
       "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
@@ -47,7 +47,7 @@
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "domain": "openface.co",
-      "points": 1011,
+      "points": 1012,
       "publishedAt": "2026-12-11T08:57:01.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 680,
+      "points": 682,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -95,8 +95,24 @@
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "domain": "reuters.com",
-      "points": 601,
+      "points": 617,
       "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "objectID": "50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+      "domain": "fast.ai",
+      "points": 607,
+      "publishedAt": "2026-12-16T16:23:17.000Z"
+    },
+    {
+      "objectID": "50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "domain": "github.com",
+      "points": 589,
+      "publishedAt": "2026-12-16T15:19:06.000Z"
     },
     {
       "objectID": "50883914",
@@ -108,11 +124,19 @@
     },
     {
       "objectID": "50917761",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "domain": "radaibench.org",
-      "points": 571,
+      "points": 576,
       "publishedAt": "2026-12-16T11:02:32.000Z"
+    },
+    {
+      "objectID": "50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "points": 548,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "objectID": "50847550",
@@ -123,52 +147,28 @@
       "publishedAt": "2026-12-11T01:58:35.000Z"
     },
     {
-      "objectID": "50920909",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "domain": "github.com",
-      "points": 541,
-      "publishedAt": "2026-12-16T15:19:06.000Z"
-    },
-    {
-      "objectID": "50921804",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://fast.ai/posts/2026-12-09-problem-finding",
-      "domain": "fast.ai",
-      "points": 538,
-      "publishedAt": "2026-12-16T16:23:17.000Z"
-    },
-    {
       "objectID": "50905666",
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "domain": "go.dev",
-      "points": 523,
+      "points": 526,
       "publishedAt": "2026-12-15T14:53:47.000Z"
-    },
-    {
-      "objectID": "50921788",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://allstate.com/serviceupdate",
-      "domain": "allstate.com",
-      "points": 516,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "objectID": "50914441",
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "domain": "krebsonsecurity.com",
-      "points": 507,
+      "points": 517,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
-      "objectID": "50879862",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://sid.ai/research/llm-output-vs-human-text",
-      "domain": "sid.ai",
-      "points": 452,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
+      "objectID": "50927560",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "domain": "wisdomtable.ai",
+      "points": 471,
+      "publishedAt": "2026-12-16T23:02:25.000Z"
     }
   ]
 }
