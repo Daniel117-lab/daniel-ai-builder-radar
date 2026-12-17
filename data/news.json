@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T21:04:39.590Z",
-  "windowStart": "2026-12-09T21:04:39.590Z",
+  "fetchedAt": "2026-12-17T05:53:02.074Z",
+  "windowStart": "2026-12-10T05:53:02.074Z",
   "queries": [
     "AI",
     "LLM",
@@ -31,7 +31,7 @@
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "domain": "openai.com",
-      "points": 1688,
+      "points": 1689,
       "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Is your son an open source AI hacker?",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
-      "points": 1166,
+      "points": 1168,
       "publishedAt": "2026-12-11T05:00:21.000Z"
     },
     {
@@ -63,16 +63,8 @@
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
       "domain": "danshapiro.com",
-      "points": 789,
+      "points": 790,
       "publishedAt": "2026-12-12T06:09:21.000Z"
-    },
-    {
-      "objectID": "50828982",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
-      "domain": "oaklandside.org",
-      "points": 744,
-      "publishedAt": "2026-12-09T21:16:45.000Z"
     },
     {
       "objectID": "50869724",
@@ -87,7 +79,7 @@
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 676,
+      "points": 679,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -103,15 +95,23 @@
       "title": "Young viewers are losing interest in AI-made content",
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
       "domain": "kidscreen.com",
-      "points": 585,
+      "points": 587,
       "publishedAt": "2026-12-14T01:37:28.000Z"
+    },
+    {
+      "objectID": "50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "domain": "reuters.com",
+      "points": 583,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "objectID": "50917761",
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "domain": "radaibench.org",
-      "points": 555,
+      "points": 564,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
@@ -127,7 +127,7 @@
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "domain": "go.dev",
-      "points": 507,
+      "points": 521,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -135,16 +135,24 @@
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "domain": "krebsonsecurity.com",
-      "points": 486,
+      "points": 504,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
-      "objectID": "50921426",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-      "domain": "reuters.com",
-      "points": 462,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "objectID": "50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "domain": "github.com",
+      "points": 477,
+      "publishedAt": "2026-12-16T15:19:06.000Z"
+    },
+    {
+      "objectID": "50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "points": 471,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "objectID": "50879862",
@@ -155,20 +163,12 @@
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
-      "objectID": "50833479",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "domain": "sarajacobs.house.gov",
-      "points": 449,
-      "publishedAt": "2026-12-10T04:24:35.000Z"
-    },
-    {
-      "objectID": "50854831",
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "domain": "news.ycombinator.com",
-      "points": 376,
-      "publishedAt": "2026-12-11T15:57:15.000Z"
+      "objectID": "50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+      "domain": "fast.ai",
+      "points": 436,
+      "publishedAt": "2026-12-16T16:23:17.000Z"
     }
   ]
 }
