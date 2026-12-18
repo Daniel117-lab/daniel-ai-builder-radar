@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T12:46:30.707Z",
-  "windowStart": "2026-12-15T12:46:30.707Z",
+  "fetchedAt": "2026-12-18T21:59:31.518Z",
+  "windowStart": "2026-12-15T21:59:31.518Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,22 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882107-20261219.htm",
+      "title": "歐洲3大指數升逾0.8%至1%以上　德股表現較好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882107-20261219.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-18T21:45:55.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882091-20261218.htm",
+      "title": "道指初段升逾200點　標普500指數及納指反覆向上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882091-20261218.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-18T14:51:06.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1882052-20261218.htm",
       "title": "港股全日升幅收窄至133點　恒指重上22000點收市",
