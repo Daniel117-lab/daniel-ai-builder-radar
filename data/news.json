@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T22:05:50.103Z",
-  "windowStart": "2026-12-10T22:05:50.103Z",
+  "fetchedAt": "2026-12-18T05:24:21.478Z",
+  "windowStart": "2026-12-11T05:24:21.478Z",
   "queries": [
     "AI",
     "LLM",
@@ -35,28 +35,12 @@
       "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
-      "objectID": "50848787",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "domain": "trustmebrocertificateauthority.com",
-      "points": 1168,
-      "publishedAt": "2026-12-11T05:00:21.000Z"
-    },
-    {
       "objectID": "50850418",
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "domain": "openface.co",
       "points": 1012,
       "publishedAt": "2026-12-11T08:57:01.000Z"
-    },
-    {
-      "objectID": "50847856",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "domain": "twitter.com",
-      "points": 987,
-      "publishedAt": "2026-12-11T02:39:54.000Z"
     },
     {
       "objectID": "50863065",
@@ -95,7 +79,7 @@
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "domain": "reuters.com",
-      "points": 617,
+      "points": 620,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -103,7 +87,7 @@
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://fast.ai/posts/2026-12-09-problem-finding",
       "domain": "fast.ai",
-      "points": 607,
+      "points": 618,
       "publishedAt": "2026-12-16T16:23:17.000Z"
     },
     {
@@ -111,7 +95,7 @@
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "domain": "github.com",
-      "points": 589,
+      "points": 597,
       "publishedAt": "2026-12-16T15:19:06.000Z"
     },
     {
@@ -135,23 +119,23 @@
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://allstate.com/serviceupdate",
       "domain": "allstate.com",
-      "points": 548,
+      "points": 550,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
-      "objectID": "50847550",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "domain": "twitter.com",
-      "points": 545,
-      "publishedAt": "2026-12-11T01:58:35.000Z"
+      "objectID": "50938868",
+      "title": "Claude Conjectures",
+      "url": "https://anthropic.com/conjectures",
+      "domain": "anthropic.com",
+      "points": 543,
+      "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
       "objectID": "50905666",
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "domain": "go.dev",
-      "points": 526,
+      "points": 527,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -159,7 +143,7 @@
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "domain": "krebsonsecurity.com",
-      "points": 517,
+      "points": 518,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -167,8 +151,24 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 471,
+      "points": 484,
       "publishedAt": "2026-12-16T23:02:25.000Z"
+    },
+    {
+      "objectID": "50879862",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://sid.ai/research/llm-output-vs-human-text",
+      "domain": "sid.ai",
+      "points": 452,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
+    },
+    {
+      "objectID": "50911359",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "domain": "thepricer.org",
+      "points": 403,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     }
   ]
 }
