@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T05:24:21.478Z",
-  "windowStart": "2026-12-11T05:24:21.478Z",
+  "fetchedAt": "2026-12-18T12:46:29.807Z",
+  "windowStart": "2026-12-11T12:46:29.807Z",
   "queries": [
     "AI",
     "LLM",
@@ -10,14 +10,6 @@
     "Anthropic"
   ],
   "stories": [
-    {
-      "objectID": "50852005",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "domain": "impidev.substack.com",
-      "points": 2105,
-      "publishedAt": "2026-12-11T12:28:05.000Z"
-    },
     {
       "objectID": "50857431",
       "title": "GPT-6.3 Astra",
@@ -31,16 +23,8 @@
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "domain": "openai.com",
-      "points": 1697,
+      "points": 1699,
       "publishedAt": "2026-12-14T19:02:44.000Z"
-    },
-    {
-      "objectID": "50850418",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "domain": "openface.co",
-      "points": 1012,
-      "publishedAt": "2026-12-11T08:57:01.000Z"
     },
     {
       "objectID": "50863065",
@@ -63,7 +47,7 @@
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 682,
+      "points": 683,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -75,27 +59,35 @@
       "publishedAt": "2026-12-12T18:11:14.000Z"
     },
     {
-      "objectID": "50921426",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-      "domain": "reuters.com",
-      "points": 620,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
-    },
-    {
       "objectID": "50921804",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://fast.ai/posts/2026-12-09-problem-finding",
       "domain": "fast.ai",
-      "points": 618,
+      "points": 621,
       "publishedAt": "2026-12-16T16:23:17.000Z"
+    },
+    {
+      "objectID": "50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "domain": "reuters.com",
+      "points": 621,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "objectID": "50938868",
+      "title": "Claude Conjectures",
+      "url": "https://anthropic.com/conjectures",
+      "domain": "anthropic.com",
+      "points": 616,
+      "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
       "objectID": "50920909",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "domain": "github.com",
-      "points": 597,
+      "points": 600,
       "publishedAt": "2026-12-16T15:19:06.000Z"
     },
     {
@@ -103,7 +95,7 @@
       "title": "Young viewers are losing interest in AI-made content",
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
       "domain": "kidscreen.com",
-      "points": 587,
+      "points": 588,
       "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
@@ -111,7 +103,7 @@
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "domain": "radaibench.org",
-      "points": 576,
+      "points": 577,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
@@ -123,19 +115,11 @@
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
-      "objectID": "50938868",
-      "title": "Claude Conjectures",
-      "url": "https://anthropic.com/conjectures",
-      "domain": "anthropic.com",
-      "points": 543,
-      "publishedAt": "2026-12-17T17:05:34.000Z"
-    },
-    {
       "objectID": "50905666",
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "domain": "go.dev",
-      "points": 527,
+      "points": 529,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -151,7 +135,7 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 484,
+      "points": 493,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -167,8 +151,24 @@
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
       "domain": "thepricer.org",
-      "points": 403,
+      "points": 405,
       "publishedAt": "2026-12-15T21:57:34.000Z"
+    },
+    {
+      "objectID": "50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "domain": "news.ycombinator.com",
+      "points": 377,
+      "publishedAt": "2026-12-11T15:57:15.000Z"
+    },
+    {
+      "objectID": "50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "domain": "twitter.com",
+      "points": 337,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     }
   ]
 }
