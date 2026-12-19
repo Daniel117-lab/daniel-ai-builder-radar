@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T21:59:30.821Z",
-  "windowStart": "2026-12-11T21:59:30.821Z",
+  "fetchedAt": "2026-12-19T05:13:52.439Z",
+  "windowStart": "2026-12-12T05:13:52.439Z",
   "queries": [
     "AI",
     "LLM",
@@ -47,7 +47,7 @@
       "title": "Claude Conjectures",
       "url": "https://anthropic.com/conjectures",
       "domain": "anthropic.com",
-      "points": 663,
+      "points": 665,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -71,15 +71,23 @@
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "domain": "reuters.com",
-      "points": 624,
+      "points": 625,
       "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "objectID": "50953345",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "domain": "github.com",
+      "points": 611,
+      "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
       "objectID": "50920909",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "domain": "github.com",
-      "points": 603,
+      "points": 607,
       "publishedAt": "2026-12-16T15:19:06.000Z"
     },
     {
@@ -123,20 +131,20 @@
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
+      "objectID": "50948647",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "domain": "hamel.dev",
+      "points": 512,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
+    },
+    {
       "objectID": "50927560",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 502,
+      "points": 504,
       "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
-      "objectID": "50953345",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "domain": "github.com",
-      "points": 466,
-      "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
       "objectID": "50879862",
@@ -147,12 +155,12 @@
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
-      "objectID": "50948647",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks",
-      "domain": "hamel.dev",
-      "points": 432,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
+      "objectID": "50953208",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "domain": "openai.com",
+      "points": 422,
+      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "objectID": "50911359",
@@ -161,14 +169,6 @@
       "domain": "thepricer.org",
       "points": 410,
       "publishedAt": "2026-12-15T21:57:34.000Z"
-    },
-    {
-      "objectID": "50953208",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "domain": "openai.com",
-      "points": 344,
-      "publishedAt": "2026-12-18T16:04:39.000Z"
     }
   ]
 }
