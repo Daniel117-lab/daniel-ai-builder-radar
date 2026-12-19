@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T12:09:15.450Z",
-  "windowStart": "2026-12-12T12:09:15.450Z",
+  "fetchedAt": "2026-12-19T17:05:53.517Z",
+  "windowStart": "2026-12-12T17:05:53.517Z",
   "queries": [
     "AI",
     "LLM",
@@ -19,20 +19,20 @@
       "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
+      "objectID": "50953345",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "domain": "github.com",
+      "points": 755,
+      "publishedAt": "2026-12-18T16:15:01.000Z"
+    },
+    {
       "objectID": "50869724",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
       "domain": "mlq.ai",
       "points": 706,
       "publishedAt": "2026-12-12T21:18:38.000Z"
-    },
-    {
-      "objectID": "50953345",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "domain": "github.com",
-      "points": 690,
-      "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
       "objectID": "50890747",
@@ -47,8 +47,16 @@
       "title": "Claude Conjectures",
       "url": "https://anthropic.com/conjectures",
       "domain": "anthropic.com",
-      "points": 670,
+      "points": 671,
       "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "objectID": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "points": 638,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "objectID": "50867875",
@@ -57,6 +65,14 @@
       "domain": "github.com",
       "points": 634,
       "publishedAt": "2026-12-12T18:11:14.000Z"
+    },
+    {
+      "objectID": "50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "points": 630,
+      "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
       "objectID": "50921804",
@@ -71,7 +87,7 @@
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "domain": "reuters.com",
-      "points": 625,
+      "points": 626,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -99,14 +115,6 @@
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
-      "objectID": "50960304",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
-      "domain": "anthropic.com",
-      "points": 557,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
-    },
-    {
       "objectID": "50921788",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://allstate.com/serviceupdate",
@@ -115,20 +123,28 @@
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
-      "objectID": "50905666",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "domain": "go.dev",
-      "points": 533,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
+      "objectID": "50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "domain": "modulovalue.com",
+      "points": 537,
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
       "objectID": "50948647",
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks",
       "domain": "hamel.dev",
-      "points": 529,
+      "points": 536,
       "publishedAt": "2026-12-18T08:44:07.000Z"
+    },
+    {
+      "objectID": "50905666",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "domain": "go.dev",
+      "points": 533,
+      "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
       "objectID": "50914441",
@@ -143,31 +159,15 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 504,
+      "points": 505,
       "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
-      "objectID": "50958822",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-      "domain": "modulovalue.com",
-      "points": 487,
-      "publishedAt": "2026-12-18T23:17:24.000Z"
-    },
-    {
-      "objectID": "50879862",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://sid.ai/research/llm-output-vs-human-text",
-      "domain": "sid.ai",
-      "points": 452,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "objectID": "50953208",
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "domain": "openai.com",
-      "points": 445,
+      "points": 462,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     }
   ]
