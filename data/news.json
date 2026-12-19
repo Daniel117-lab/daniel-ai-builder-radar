@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T05:13:52.439Z",
-  "windowStart": "2026-12-12T05:13:52.439Z",
+  "fetchedAt": "2026-12-19T12:09:15.450Z",
+  "windowStart": "2026-12-12T12:09:15.450Z",
   "queries": [
     "AI",
     "LLM",
@@ -19,27 +19,27 @@
       "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
-      "objectID": "50863065",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
-      "domain": "danshapiro.com",
-      "points": 790,
-      "publishedAt": "2026-12-12T06:09:21.000Z"
-    },
-    {
       "objectID": "50869724",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
       "domain": "mlq.ai",
-      "points": 705,
+      "points": 706,
       "publishedAt": "2026-12-12T21:18:38.000Z"
+    },
+    {
+      "objectID": "50953345",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "domain": "github.com",
+      "points": 690,
+      "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
       "objectID": "50890747",
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 687,
+      "points": 688,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -47,7 +47,7 @@
       "title": "Claude Conjectures",
       "url": "https://anthropic.com/conjectures",
       "domain": "anthropic.com",
-      "points": 665,
+      "points": 670,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -75,14 +75,6 @@
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
-      "objectID": "50953345",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "domain": "github.com",
-      "points": 611,
-      "publishedAt": "2026-12-18T16:15:01.000Z"
-    },
-    {
       "objectID": "50920909",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
@@ -107,11 +99,19 @@
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
+      "objectID": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "points": 557,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
       "objectID": "50921788",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://allstate.com/serviceupdate",
       "domain": "allstate.com",
-      "points": 555,
+      "points": 556,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -123,20 +123,20 @@
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
-      "objectID": "50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "domain": "krebsonsecurity.com",
-      "points": 523,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
-    },
-    {
       "objectID": "50948647",
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks",
       "domain": "hamel.dev",
-      "points": 512,
+      "points": 529,
       "publishedAt": "2026-12-18T08:44:07.000Z"
+    },
+    {
+      "objectID": "50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "domain": "krebsonsecurity.com",
+      "points": 524,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "objectID": "50927560",
@@ -145,6 +145,14 @@
       "domain": "wisdomtable.ai",
       "points": 504,
       "publishedAt": "2026-12-16T23:02:25.000Z"
+    },
+    {
+      "objectID": "50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "domain": "modulovalue.com",
+      "points": 487,
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
       "objectID": "50879862",
@@ -159,16 +167,8 @@
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "domain": "openai.com",
-      "points": 422,
+      "points": 445,
       "publishedAt": "2026-12-18T16:04:39.000Z"
-    },
-    {
-      "objectID": "50911359",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-      "domain": "thepricer.org",
-      "points": 410,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
     }
   ]
 }
