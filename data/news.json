@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T17:05:53.517Z",
-  "windowStart": "2026-12-12T17:05:53.517Z",
+  "fetchedAt": "2026-12-19T21:18:58.419Z",
+  "windowStart": "2026-12-12T21:18:58.419Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,31 +15,39 @@
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "domain": "openai.com",
-      "points": 1699,
+      "points": 1700,
       "publishedAt": "2026-12-14T19:02:44.000Z"
+    },
+    {
+      "objectID": "50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "points": 1547,
+      "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
       "objectID": "50953345",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "domain": "github.com",
-      "points": 755,
+      "points": 789,
       "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
-      "objectID": "50869724",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
-      "domain": "mlq.ai",
-      "points": 706,
-      "publishedAt": "2026-12-12T21:18:38.000Z"
+      "objectID": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "points": 711,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "objectID": "50890747",
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 688,
+      "points": 689,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -49,30 +57,6 @@
       "domain": "anthropic.com",
       "points": 671,
       "publishedAt": "2026-12-17T17:05:34.000Z"
-    },
-    {
-      "objectID": "50960304",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
-      "domain": "anthropic.com",
-      "points": 638,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
-    },
-    {
-      "objectID": "50867875",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "domain": "github.com",
-      "points": 634,
-      "publishedAt": "2026-12-12T18:11:14.000Z"
-    },
-    {
-      "objectID": "50965083",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "domain": "twitter.com",
-      "points": 630,
-      "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
       "objectID": "50921804",
@@ -115,6 +99,14 @@
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
+      "objectID": "50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "domain": "news.ycombinator.com",
+      "points": 576,
+      "publishedAt": "2026-12-19T18:29:30.000Z"
+    },
+    {
       "objectID": "50921788",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://allstate.com/serviceupdate",
@@ -127,7 +119,7 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
       "domain": "modulovalue.com",
-      "points": 537,
+      "points": 552,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -135,7 +127,7 @@
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks",
       "domain": "hamel.dev",
-      "points": 536,
+      "points": 542,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -159,7 +151,7 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 505,
+      "points": 506,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -167,8 +159,16 @@
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "domain": "openai.com",
-      "points": 462,
+      "points": 468,
       "publishedAt": "2026-12-18T16:04:39.000Z"
+    },
+    {
+      "objectID": "50879862",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://sid.ai/research/llm-output-vs-human-text",
+      "domain": "sid.ai",
+      "points": 452,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     }
   ]
 }
