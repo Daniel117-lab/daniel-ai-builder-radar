@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T12:18:02.386Z",
-  "windowStart": "2026-12-17T12:18:02.386Z",
+  "fetchedAt": "2026-12-20T21:37:22.328Z",
+  "windowStart": "2026-12-17T21:37:22.328Z",
   "markets": [
     {
       "id": "hk",
@@ -161,14 +161,6 @@
       "source": "香港電台財經新聞",
       "market": "global",
       "publishedAt": "2026-12-18T00:17:30.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881951-20261217.htm",
-      "title": "美股初段升約1%至近3%　納指升幅較大",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881951-20261217.htm",
-      "source": "香港電台財經新聞",
-      "market": "us",
-      "publishedAt": "2026-12-17T14:51:44.000Z"
     }
   ]
 }

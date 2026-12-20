@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T12:18:00.757Z",
-  "windowStart": "2026-12-13T12:18:00.757Z",
+  "fetchedAt": "2026-12-20T21:37:21.615Z",
+  "windowStart": "2026-12-13T21:37:21.615Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,31 +15,39 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2529,
+      "points": 2828,
       "publishedAt": "2026-12-19T14:06:24.000Z"
-    },
-    {
-      "objectID": "50895017",
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "domain": "openai.com",
-      "points": 1702,
-      "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
       "objectID": "50968353",
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1537,
+      "points": 1779,
       "publishedAt": "2026-12-19T18:29:30.000Z"
+    },
+    {
+      "objectID": "50895017",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "domain": "openai.com",
+      "points": 1703,
+      "publishedAt": "2026-12-14T19:02:44.000Z"
+    },
+    {
+      "objectID": "50976255",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "points": 1286,
+      "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
       "objectID": "50953345",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "domain": "github.com",
-      "points": 805,
+      "points": 808,
       "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
@@ -47,7 +55,7 @@
       "title": "Expanding our safeguards on AI research",
       "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
-      "points": 784,
+      "points": 806,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -55,7 +63,7 @@
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 689,
+      "points": 690,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -71,7 +79,7 @@
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "domain": "reuters.com",
-      "points": 626,
+      "points": 627,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -91,20 +99,20 @@
       "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
-      "objectID": "50917761",
-      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "domain": "radaibench.org",
-      "points": 577,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
-    },
-    {
       "objectID": "50958822",
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
       "domain": "modulovalue.com",
-      "points": 572,
+      "points": 579,
       "publishedAt": "2026-12-18T23:17:24.000Z"
+    },
+    {
+      "objectID": "50917761",
+      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "domain": "radaibench.org",
+      "points": 578,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "objectID": "50921788",
@@ -119,7 +127,7 @@
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks",
       "domain": "hamel.dev",
-      "points": 546,
+      "points": 550,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -143,7 +151,7 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
-      "points": 509,
+      "points": 510,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -151,23 +159,15 @@
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "domain": "openai.com",
-      "points": 477,
+      "points": 480,
       "publishedAt": "2026-12-18T16:04:39.000Z"
-    },
-    {
-      "objectID": "50879862",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://sid.ai/research/llm-output-vs-human-text",
-      "domain": "sid.ai",
-      "points": 452,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "objectID": "50960937",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "domain": "news.ycombinator.com",
-      "points": 420,
+      "points": 438,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     }
   ]
