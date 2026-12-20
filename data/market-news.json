@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T05:01:38.267Z",
-  "windowStart": "2026-12-17T05:01:38.267Z",
+  "fetchedAt": "2026-12-20T12:18:02.386Z",
+  "windowStart": "2026-12-17T12:18:02.386Z",
   "markets": [
     {
       "id": "hk",
@@ -169,54 +169,6 @@
       "source": "香港電台財經新聞",
       "market": "us",
       "publishedAt": "2026-12-17T14:51:44.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881899-20261217.htm",
-      "title": "恒指收市跌84點　公用股跌幅較大",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881899-20261217.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-17T08:36:22.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881889-20261217.htm",
-      "title": "滬股低收約0.2%　深證成指及創業板指數升幅收窄",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881889-20261217.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-12-17T07:09:48.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881886-20261217.htm",
-      "title": "韓股高收約2.3%　連升兩日",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881886-20261217.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-17T06:37:31.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881885-20261217.htm",
-      "title": "日股高收約3%　創1星期新高",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881885-20261217.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-17T06:36:10.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881882-20261217.htm",
-      "title": "台股高收1400點　重上38000點",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881882-20261217.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-17T06:31:22.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1881876-20261217.htm",
-      "title": "恒指下午初段偏軟",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881876-20261217.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-17T05:07:23.000Z"
     }
   ]
 }
