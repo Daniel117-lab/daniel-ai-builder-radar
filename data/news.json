@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T05:41:27.438Z",
-  "windowStart": "2026-12-14T05:41:27.438Z",
+  "fetchedAt": "2026-12-21T15:23:52.473Z",
+  "windowStart": "2026-12-14T15:23:52.473Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2880,
+      "points": 2914,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -23,31 +23,39 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1842,
+      "points": 1869,
       "publishedAt": "2026-12-19T18:29:30.000Z"
-    },
-    {
-      "objectID": "50976255",
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "domain": "github.com",
-      "points": 1488,
-      "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
       "objectID": "50983207",
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic",
       "domain": "verne.sh",
-      "points": 852,
+      "points": 1621,
       "publishedAt": "2026-12-20T23:50:36.000Z"
+    },
+    {
+      "objectID": "50976255",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "points": 1599,
+      "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
+    {
+      "objectID": "50988103",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "domain": "twitter.com",
+      "points": 878,
+      "publishedAt": "2026-12-21T09:32:34.000Z"
     },
     {
       "objectID": "50960304",
       "title": "Expanding our safeguards on AI research",
       "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
-      "points": 812,
+      "points": 820,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -55,16 +63,8 @@
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "domain": "github.com",
-      "points": 810,
+      "points": 811,
       "publishedAt": "2026-12-18T16:15:01.000Z"
-    },
-    {
-      "objectID": "50890747",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "domain": "news.ycombinator.com",
-      "points": 691,
-      "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
       "objectID": "50921804",
@@ -87,15 +87,23 @@
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "domain": "github.com",
-      "points": 613,
+      "points": 614,
       "publishedAt": "2026-12-16T15:19:06.000Z"
+    },
+    {
+      "objectID": "50983657",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "domain": "danclark.org",
+      "points": 584,
+      "publishedAt": "2026-12-21T00:41:17.000Z"
     },
     {
       "objectID": "50958822",
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
       "domain": "modulovalue.com",
-      "points": 581,
+      "points": 583,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -103,8 +111,16 @@
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "domain": "radaibench.org",
-      "points": 578,
+      "points": 579,
       "publishedAt": "2026-12-16T11:02:32.000Z"
+    },
+    {
+      "objectID": "50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "domain": "cnbc.com",
+      "points": 557,
+      "publishedAt": "2026-12-21T01:30:52.000Z"
     },
     {
       "objectID": "50921788",
@@ -113,6 +129,14 @@
       "domain": "allstate.com",
       "points": 557,
       "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "objectID": "50983734",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "domain": "twitter.com",
+      "points": 552,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
       "objectID": "50948647",
@@ -127,7 +151,7 @@
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "domain": "go.dev",
-      "points": 533,
+      "points": 534,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -145,30 +169,6 @@
       "domain": "wisdomtable.ai",
       "points": 510,
       "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
-      "objectID": "50911359",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-      "domain": "thepricer.org",
-      "points": 415,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
-    },
-    {
-      "objectID": "50983657",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "domain": "danclark.org",
-      "points": 408,
-      "publishedAt": "2026-12-21T00:41:17.000Z"
-    },
-    {
-      "objectID": "50972208",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "domain": "alphaxiv.org",
-      "points": 379,
-      "publishedAt": "2026-12-20T00:59:15.000Z"
     }
   ]
 }
