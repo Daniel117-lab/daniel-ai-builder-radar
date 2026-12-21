@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T21:37:21.615Z",
-  "windowStart": "2026-12-13T21:37:21.615Z",
+  "fetchedAt": "2026-12-21T05:41:27.438Z",
+  "windowStart": "2026-12-14T05:41:27.438Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2828,
+      "points": 2880,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -23,47 +23,47 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1779,
+      "points": 1842,
       "publishedAt": "2026-12-19T18:29:30.000Z"
-    },
-    {
-      "objectID": "50895017",
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "domain": "openai.com",
-      "points": 1703,
-      "publishedAt": "2026-12-14T19:02:44.000Z"
     },
     {
       "objectID": "50976255",
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
       "domain": "github.com",
-      "points": 1286,
+      "points": 1488,
       "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
-      "objectID": "50953345",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "domain": "github.com",
-      "points": 808,
-      "publishedAt": "2026-12-18T16:15:01.000Z"
+      "objectID": "50983207",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic",
+      "domain": "verne.sh",
+      "points": 852,
+      "publishedAt": "2026-12-20T23:50:36.000Z"
     },
     {
       "objectID": "50960304",
       "title": "Expanding our safeguards on AI research",
       "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
-      "points": 806,
+      "points": 812,
       "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "objectID": "50953345",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "domain": "github.com",
+      "points": 810,
+      "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
       "objectID": "50890747",
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
-      "points": 690,
+      "points": 691,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -87,23 +87,15 @@
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "domain": "github.com",
-      "points": 610,
+      "points": 613,
       "publishedAt": "2026-12-16T15:19:06.000Z"
-    },
-    {
-      "objectID": "50883914",
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "domain": "kidscreen.com",
-      "points": 588,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "objectID": "50958822",
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
       "domain": "modulovalue.com",
-      "points": 579,
+      "points": 581,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -119,7 +111,7 @@
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://allstate.com/serviceupdate",
       "domain": "allstate.com",
-      "points": 556,
+      "points": 557,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -155,20 +147,28 @@
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
-      "objectID": "50953208",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "domain": "openai.com",
-      "points": 480,
-      "publishedAt": "2026-12-18T16:04:39.000Z"
+      "objectID": "50911359",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "domain": "thepricer.org",
+      "points": 415,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
-      "objectID": "50960937",
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "domain": "news.ycombinator.com",
-      "points": 438,
-      "publishedAt": "2026-12-19T03:07:18.000Z"
+      "objectID": "50983657",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "domain": "danclark.org",
+      "points": 408,
+      "publishedAt": "2026-12-21T00:41:17.000Z"
+    },
+    {
+      "objectID": "50972208",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "domain": "alphaxiv.org",
+      "points": 379,
+      "publishedAt": "2026-12-20T00:59:15.000Z"
     }
   ]
 }
