@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T15:23:52.473Z",
-  "windowStart": "2026-12-14T15:23:52.473Z",
+  "fetchedAt": "2026-12-22T00:36:55.151Z",
+  "windowStart": "2026-12-15T00:36:55.151Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2914,
+      "points": 2930,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1869,
+      "points": 1880,
       "publishedAt": "2026-12-19T18:29:30.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic",
       "domain": "verne.sh",
-      "points": 1621,
+      "points": 1703,
       "publishedAt": "2026-12-20T23:50:36.000Z"
     },
     {
@@ -39,23 +39,23 @@
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
       "domain": "github.com",
-      "points": 1599,
+      "points": 1630,
       "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
-      "objectID": "50988103",
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "domain": "twitter.com",
-      "points": 878,
-      "publishedAt": "2026-12-21T09:32:34.000Z"
+      "objectID": "50991352",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "domain": "simmsreeve.com",
+      "points": 858,
+      "publishedAt": "2026-12-21T14:47:45.000Z"
     },
     {
       "objectID": "50960304",
       "title": "Expanding our safeguards on AI research",
       "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
-      "points": 820,
+      "points": 826,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "domain": "github.com",
-      "points": 811,
+      "points": 813,
       "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
@@ -71,7 +71,7 @@
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://fast.ai/posts/2026-12-09-problem-finding",
       "domain": "fast.ai",
-      "points": 631,
+      "points": 632,
       "publishedAt": "2026-12-16T16:23:17.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "domain": "danclark.org",
-      "points": 584,
+      "points": 597,
       "publishedAt": "2026-12-21T00:41:17.000Z"
     },
     {
@@ -103,7 +103,7 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
       "domain": "modulovalue.com",
-      "points": 583,
+      "points": 585,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -115,12 +115,28 @@
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
+      "objectID": "50983734",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "domain": "twitter.com",
+      "points": 571,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
+    },
+    {
       "objectID": "50984048",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "domain": "cnbc.com",
-      "points": 557,
+      "points": 563,
       "publishedAt": "2026-12-21T01:30:52.000Z"
+    },
+    {
+      "objectID": "50982847",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+      "domain": "openai.com",
+      "points": 561,
+      "publishedAt": "2026-12-20T23:00:07.000Z"
     },
     {
       "objectID": "50921788",
@@ -131,19 +147,11 @@
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
-      "objectID": "50983734",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "domain": "twitter.com",
-      "points": 552,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
-    },
-    {
       "objectID": "50948647",
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks",
       "domain": "hamel.dev",
-      "points": 550,
+      "points": 551,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -161,14 +169,6 @@
       "domain": "krebsonsecurity.com",
       "points": 525,
       "publishedAt": "2026-12-16T03:26:39.000Z"
-    },
-    {
-      "objectID": "50927560",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "domain": "wisdomtable.ai",
-      "points": 510,
-      "publishedAt": "2026-12-16T23:02:25.000Z"
     }
   ]
 }
