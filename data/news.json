@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T00:36:55.151Z",
-  "windowStart": "2026-12-15T00:36:55.151Z",
+  "fetchedAt": "2026-12-22T14:01:21.957Z",
+  "windowStart": "2026-12-15T14:01:21.957Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2930,
+      "points": 2935,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1880,
+      "points": 1887,
       "publishedAt": "2026-12-19T18:29:30.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic",
       "domain": "verne.sh",
-      "points": 1703,
+      "points": 1756,
       "publishedAt": "2026-12-20T23:50:36.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
       "domain": "github.com",
-      "points": 1630,
+      "points": 1649,
       "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
@@ -47,8 +47,24 @@
       "title": "I hope Anthropic don’t bring an end to our luck",
       "url": "https://simmsreeve.com/blog/lucky",
       "domain": "simmsreeve.com",
-      "points": 858,
+      "points": 900,
       "publishedAt": "2026-12-21T14:47:45.000Z"
+    },
+    {
+      "objectID": "51000839",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+      "domain": "mutable.cc",
+      "points": 882,
+      "publishedAt": "2026-12-22T02:18:16.000Z"
+    },
+    {
+      "objectID": "50996047",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "domain": "commontraces.org",
+      "points": 842,
+      "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
       "objectID": "50960304",
@@ -67,12 +83,36 @@
       "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
+      "objectID": "51002983",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "domain": "news.ycombinator.com",
+      "points": 736,
+      "publishedAt": "2026-12-22T07:34:38.000Z"
+    },
+    {
+      "objectID": "51004044",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "news.ycombinator.com",
+      "points": 660,
+      "publishedAt": "2026-12-22T09:36:14.000Z"
+    },
+    {
       "objectID": "50921804",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://fast.ai/posts/2026-12-09-problem-finding",
       "domain": "fast.ai",
-      "points": 632,
+      "points": 634,
       "publishedAt": "2026-12-16T16:23:17.000Z"
+    },
+    {
+      "objectID": "50990681",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "domain": "openai.com",
+      "points": 628,
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "objectID": "50921426",
@@ -83,11 +123,19 @@
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
+      "objectID": "51000903",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "domain": "news.ycombinator.com",
+      "points": 625,
+      "publishedAt": "2026-12-22T02:25:42.000Z"
+    },
+    {
       "objectID": "50920909",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "domain": "github.com",
-      "points": 614,
+      "points": 615,
       "publishedAt": "2026-12-16T15:19:06.000Z"
     },
     {
@@ -95,7 +143,7 @@
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "domain": "danclark.org",
-      "points": 597,
+      "points": 600,
       "publishedAt": "2026-12-21T00:41:17.000Z"
     },
     {
@@ -107,68 +155,20 @@
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
+      "objectID": "50983734",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "domain": "twitter.com",
+      "points": 580,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
+    },
+    {
       "objectID": "50917761",
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "domain": "radaibench.org",
       "points": 579,
       "publishedAt": "2026-12-16T11:02:32.000Z"
-    },
-    {
-      "objectID": "50983734",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "domain": "twitter.com",
-      "points": 571,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
-    },
-    {
-      "objectID": "50984048",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "domain": "cnbc.com",
-      "points": 563,
-      "publishedAt": "2026-12-21T01:30:52.000Z"
-    },
-    {
-      "objectID": "50982847",
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
-      "domain": "openai.com",
-      "points": 561,
-      "publishedAt": "2026-12-20T23:00:07.000Z"
-    },
-    {
-      "objectID": "50921788",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://allstate.com/serviceupdate",
-      "domain": "allstate.com",
-      "points": 557,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "objectID": "50948647",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks",
-      "domain": "hamel.dev",
-      "points": 551,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
-    },
-    {
-      "objectID": "50905666",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "domain": "go.dev",
-      "points": 534,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
-    },
-    {
-      "objectID": "50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "domain": "krebsonsecurity.com",
-      "points": 525,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
     }
   ]
 }
