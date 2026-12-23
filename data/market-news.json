@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T23:07:30.068Z",
-  "windowStart": "2026-12-19T23:07:30.068Z",
+  "fetchedAt": "2026-12-23T13:50:13.900Z",
+  "windowStart": "2026-12-20T13:50:13.900Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,94 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882603-20261223.htm",
+      "title": "港股高收362點　科技及金融股支持大市",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882603-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-23T08:46:25.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882588-20261223.htm",
+      "title": "滬深股市下挫　創業板指數跌逾2.5%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882588-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-23T07:22:07.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882584-20261223.htm",
+      "title": "韓股收市升約1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882584-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-23T06:50:59.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882583-20261223.htm",
+      "title": "日股低收逾1.3%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882583-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-23T06:49:20.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882580-20261223.htm",
+      "title": "台股低收近4%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882580-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-23T06:34:47.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882576-20261223.htm",
+      "title": "港股下午初段升2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882576-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-23T05:07:02.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882567-20261223.htm",
+      "title": "恒指半日升477點　科指升2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882567-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-23T04:16:58.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882564-20261223.htm",
+      "title": "深證成指和創業板指數半日跌近1%或以上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882564-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-23T03:47:40.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882559-20261223.htm",
+      "title": "日股半日跌逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882559-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-23T02:40:52.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882557-20261223.htm",
+      "title": "恒指升幅擴大至逾500點　科指升約2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882557-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-23T02:30:43.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882554-20261223.htm",
+      "title": "恒指升幅擴大至逾400點　重磅股造好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882554-20261223.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-23T02:11:19.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1882525-20261223.htm",
       "title": "道指收市偏軟　納指跌逾1%　結束4日升勢",

@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T23:07:28.502Z",
-  "windowStart": "2026-12-15T23:07:28.502Z",
+  "fetchedAt": "2026-12-23T13:50:12.918Z",
+  "windowStart": "2026-12-16T13:50:12.918Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2937,
+      "points": 2940,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1889,
+      "points": 1890,
       "publishedAt": "2026-12-19T18:29:30.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic",
       "domain": "verne.sh",
-      "points": 1781,
+      "points": 1787,
       "publishedAt": "2026-12-20T23:50:36.000Z"
     },
     {
@@ -39,39 +39,39 @@
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
       "domain": "github.com",
-      "points": 1655,
+      "points": 1658,
       "publishedAt": "2026-12-20T12:37:23.000Z"
-    },
-    {
-      "objectID": "51002983",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "domain": "news.ycombinator.com",
-      "points": 1246,
-      "publishedAt": "2026-12-22T07:34:38.000Z"
-    },
-    {
-      "objectID": "51004044",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "domain": "news.ycombinator.com",
-      "points": 1238,
-      "publishedAt": "2026-12-22T09:36:14.000Z"
     },
     {
       "objectID": "51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery",
       "domain": "mistral.ai",
-      "points": 1179,
+      "points": 1527,
       "publishedAt": "2026-12-22T15:58:09.000Z"
+    },
+    {
+      "objectID": "51004044",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "news.ycombinator.com",
+      "points": 1286,
+      "publishedAt": "2026-12-22T09:36:14.000Z"
+    },
+    {
+      "objectID": "51002983",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "domain": "news.ycombinator.com",
+      "points": 1285,
+      "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
       "objectID": "51000839",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
       "domain": "mutable.cc",
-      "points": 1179,
+      "points": 1206,
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "url": "https://commontraces.org/",
       "domain": "commontraces.org",
-      "points": 927,
+      "points": 936,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -87,7 +87,7 @@
       "title": "I hope Anthropic don’t bring an end to our luck",
       "url": "https://simmsreeve.com/blog/lucky",
       "domain": "simmsreeve.com",
-      "points": 913,
+      "points": 916,
       "publishedAt": "2026-12-21T14:47:45.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
       "domain": "news.ycombinator.com",
-      "points": 832,
+      "points": 846,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -111,7 +111,7 @@
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "domain": "github.com",
-      "points": 813,
+      "points": 814,
       "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
@@ -119,7 +119,7 @@
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
       "domain": "simonwillison.net",
-      "points": 698,
+      "points": 708,
       "publishedAt": "2026-12-22T00:09:39.000Z"
     },
     {
@@ -127,8 +127,16 @@
       "title": "OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "domain": "openai.com",
-      "points": 639,
+      "points": 644,
       "publishedAt": "2026-12-21T13:58:01.000Z"
+    },
+    {
+      "objectID": "51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "points": 638,
+      "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
       "objectID": "50921804",
@@ -161,14 +169,6 @@
       "domain": "danclark.org",
       "points": 605,
       "publishedAt": "2026-12-21T00:41:17.000Z"
-    },
-    {
-      "objectID": "50983734",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "domain": "twitter.com",
-      "points": 585,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
     }
   ]
 }
