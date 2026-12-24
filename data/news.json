@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T22:57:07.793Z",
-  "windowStart": "2026-12-16T22:57:07.793Z",
+  "fetchedAt": "2026-12-24T06:06:03.487Z",
+  "windowStart": "2026-12-17T06:06:03.487Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2941,
+      "points": 2944,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic",
       "domain": "verne.sh",
-      "points": 1792,
+      "points": 1793,
       "publishedAt": "2026-12-20T23:50:36.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
       "domain": "github.com",
-      "points": 1659,
+      "points": 1660,
       "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
@@ -47,7 +47,7 @@
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery",
       "domain": "mistral.ai",
-      "points": 1562,
+      "points": 1566,
       "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
@@ -55,7 +55,7 @@
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
-      "points": 1309,
+      "points": 1317,
       "publishedAt": "2026-12-22T09:36:14.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "domain": "news.ycombinator.com",
-      "points": 1300,
+      "points": 1304,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -71,7 +71,7 @@
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
       "domain": "mutable.cc",
-      "points": 1223,
+      "points": 1225,
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "url": "https://commontraces.org/",
       "domain": "commontraces.org",
-      "points": 941,
+      "points": 943,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
       "domain": "news.ycombinator.com",
-      "points": 853,
+      "points": 854,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -107,6 +107,14 @@
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
+      "objectID": "51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "points": 819,
+      "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
       "objectID": "50953345",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
@@ -115,19 +123,11 @@
       "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
-      "objectID": "51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "domain": "news.ycombinator.com",
-      "points": 805,
-      "publishedAt": "2026-12-23T00:28:03.000Z"
-    },
-    {
       "objectID": "50999634",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
       "domain": "simonwillison.net",
-      "points": 714,
+      "points": 716,
       "publishedAt": "2026-12-22T00:09:39.000Z"
     },
     {
