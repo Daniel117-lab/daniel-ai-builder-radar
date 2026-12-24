@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-24T06:06:04.683Z",
-  "windowStart": "2026-12-21T06:06:04.683Z",
+  "fetchedAt": "2026-12-24T13:54:16.066Z",
+  "windowStart": "2026-12-21T13:54:16.066Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,38 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882721-20261224.htm",
+      "title": "內地股市靠穩收市　滬股升逾0.1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882721-20261224.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-24T08:13:43.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882714-20261224.htm",
+      "title": "韓股高收逾0.4%　本周累計升近2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882714-20261224.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-24T07:07:57.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882713-20261224.htm",
+      "title": "日股高收0.7%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882713-20261224.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-24T06:51:52.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882712-20261224.htm",
+      "title": "台股高收約2.1%　本周累計跌約1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882712-20261224.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-24T06:49:06.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1882701-20261224.htm",
       "title": "港股半日市　恒指高收103點　本周升逾3%",
@@ -337,54 +369,6 @@
       "source": "香港電台財經新聞",
       "market": "us",
       "publishedAt": "2026-12-21T14:52:15.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882362-20261221.htm",
-      "title": "港股現貨市場平均每日成交金額按年上升2%至2603億元",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882362-20261221.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-21T12:08:04.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882334-20261221.htm",
-      "title": "港股收市升近1%　科指升近3%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882334-20261221.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-21T08:46:57.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882322-20261221.htm",
-      "title": "滬股收市靠穩　深成指及創業板指數升逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882322-20261221.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-12-21T07:08:44.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882318-20261221.htm",
-      "title": "日股高收1.6%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882318-20261221.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-21T06:48:36.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882320-20261221.htm",
-      "title": "韓股收市升近3%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882320-20261221.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-21T06:47:00.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882317-20261221.htm",
-      "title": "台股高收近3%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882317-20261221.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-21T06:36:45.000Z"
     }
   ]
 }
