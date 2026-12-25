@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-24T22:55:48.714Z",
-  "windowStart": "2026-12-17T22:55:48.714Z",
+  "fetchedAt": "2026-12-25T13:48:30.323Z",
+  "windowStart": "2026-12-18T13:48:30.323Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2946,
+      "points": 2947,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1891,
+      "points": 1892,
       "publishedAt": "2026-12-19T18:29:30.000Z"
     },
     {
@@ -31,8 +31,16 @@
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic",
       "domain": "verne.sh",
-      "points": 1793,
+      "points": 1795,
       "publishedAt": "2026-12-20T23:50:36.000Z"
+    },
+    {
+      "objectID": "51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "domain": "semafor.com",
+      "points": 1725,
+      "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
       "objectID": "50976255",
@@ -47,7 +55,7 @@
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery",
       "domain": "mistral.ai",
-      "points": 1582,
+      "points": 1589,
       "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
@@ -55,7 +63,7 @@
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
-      "points": 1324,
+      "points": 1325,
       "publishedAt": "2026-12-22T09:36:14.000Z"
     },
     {
@@ -63,7 +71,7 @@
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "domain": "news.ycombinator.com",
-      "points": 1310,
+      "points": 1312,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -71,7 +79,7 @@
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
       "domain": "mutable.cc",
-      "points": 1233,
+      "points": 1239,
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
@@ -79,7 +87,7 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
-      "points": 1023,
+      "points": 1236,
       "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
@@ -87,7 +95,7 @@
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "url": "https://commontraces.org/",
       "domain": "commontraces.org",
-      "points": 943,
+      "points": 944,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -103,7 +111,7 @@
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
       "domain": "news.ycombinator.com",
-      "points": 856,
+      "points": 857,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -111,7 +119,7 @@
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
-      "points": 834,
+      "points": 838,
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
@@ -131,19 +139,11 @@
       "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
-      "objectID": "51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "domain": "semafor.com",
-      "points": 740,
-      "publishedAt": "2026-12-23T19:17:45.000Z"
-    },
-    {
       "objectID": "50999634",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
       "domain": "simonwillison.net",
-      "points": 719,
+      "points": 720,
       "publishedAt": "2026-12-22T00:09:39.000Z"
     },
     {
