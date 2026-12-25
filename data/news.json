@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T13:48:30.323Z",
-  "windowStart": "2026-12-18T13:48:30.323Z",
+  "fetchedAt": "2026-12-25T22:56:03.450Z",
+  "windowStart": "2026-12-18T22:56:03.450Z",
   "queries": [
     "AI",
     "LLM",
@@ -23,8 +23,16 @@
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "domain": "news.ycombinator.com",
-      "points": 1892,
+      "points": 1893,
       "publishedAt": "2026-12-19T18:29:30.000Z"
+    },
+    {
+      "objectID": "51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "domain": "semafor.com",
+      "points": 1889,
+      "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
       "objectID": "50983207",
@@ -35,19 +43,11 @@
       "publishedAt": "2026-12-20T23:50:36.000Z"
     },
     {
-      "objectID": "51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "domain": "semafor.com",
-      "points": 1725,
-      "publishedAt": "2026-12-23T19:17:45.000Z"
-    },
-    {
       "objectID": "50976255",
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
       "domain": "github.com",
-      "points": 1660,
+      "points": 1661,
       "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
@@ -55,7 +55,7 @@
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery",
       "domain": "mistral.ai",
-      "points": 1589,
+      "points": 1591,
       "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
-      "points": 1325,
+      "points": 1326,
       "publishedAt": "2026-12-22T09:36:14.000Z"
     },
     {
@@ -71,8 +71,16 @@
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "domain": "news.ycombinator.com",
-      "points": 1312,
+      "points": 1313,
       "publishedAt": "2026-12-22T07:34:38.000Z"
+    },
+    {
+      "objectID": "51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "domain": "vectorwire.ai",
+      "points": 1267,
+      "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
       "objectID": "51000839",
@@ -81,14 +89,6 @@
       "domain": "mutable.cc",
       "points": 1239,
       "publishedAt": "2026-12-22T02:18:16.000Z"
-    },
-    {
-      "objectID": "51036170",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "domain": "vectorwire.ai",
-      "points": 1236,
-      "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
       "objectID": "50996047",
@@ -119,7 +119,7 @@
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
-      "points": 838,
+      "points": 839,
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
@@ -129,14 +129,6 @@
       "domain": "anthropic.com",
       "points": 827,
       "publishedAt": "2026-12-19T01:45:19.000Z"
-    },
-    {
-      "objectID": "50953345",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "domain": "github.com",
-      "points": 815,
-      "publishedAt": "2026-12-18T16:15:01.000Z"
     },
     {
       "objectID": "50999634",
@@ -169,6 +161,14 @@
       "domain": "twitter.com",
       "points": 588,
       "publishedAt": "2026-12-21T00:50:08.000Z"
+    },
+    {
+      "objectID": "50982847",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+      "domain": "openai.com",
+      "points": 586,
+      "publishedAt": "2026-12-20T23:00:07.000Z"
     }
   ]
 }
