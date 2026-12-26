@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T22:56:04.182Z",
-  "windowStart": "2026-12-22T22:56:04.182Z",
+  "fetchedAt": "2026-12-26T05:54:00.434Z",
+  "windowStart": "2026-12-23T05:54:00.434Z",
   "markets": [
     {
       "id": "hk",
@@ -257,54 +257,6 @@
       "source": "香港電台財經新聞",
       "market": "global",
       "publishedAt": "2026-12-23T06:34:47.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882576-20261223.htm",
-      "title": "港股下午初段升2%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882576-20261223.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-23T05:07:02.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882567-20261223.htm",
-      "title": "恒指半日升477點　科指升2%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882567-20261223.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-23T04:16:58.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882564-20261223.htm",
-      "title": "深證成指和創業板指數半日跌近1%或以上",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882564-20261223.htm",
-      "source": "香港電台財經新聞",
-      "market": "cn",
-      "publishedAt": "2026-12-23T03:47:40.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882559-20261223.htm",
-      "title": "日股半日跌逾1%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882559-20261223.htm",
-      "source": "香港電台財經新聞",
-      "market": "global",
-      "publishedAt": "2026-12-23T02:40:52.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882557-20261223.htm",
-      "title": "恒指升幅擴大至逾500點　科指升約2%",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882557-20261223.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-23T02:30:43.000Z"
-    },
-    {
-      "id": "https://news.rthk.hk/rthk/ch/component/k2/1882554-20261223.htm",
-      "title": "恒指升幅擴大至逾400點　重磅股造好",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882554-20261223.htm",
-      "source": "香港電台財經新聞",
-      "market": "hk",
-      "publishedAt": "2026-12-23T02:11:19.000Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T22:56:03.450Z",
-  "windowStart": "2026-12-18T22:56:03.450Z",
+  "fetchedAt": "2026-12-26T05:53:59.925Z",
+  "windowStart": "2026-12-19T05:53:59.925Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,8 +15,16 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "domain": "twitter.com",
-      "points": 2947,
+      "points": 2949,
       "publishedAt": "2026-12-19T14:06:24.000Z"
+    },
+    {
+      "objectID": "51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "domain": "semafor.com",
+      "points": 1907,
+      "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
       "objectID": "50968353",
@@ -25,14 +33,6 @@
       "domain": "news.ycombinator.com",
       "points": 1893,
       "publishedAt": "2026-12-19T18:29:30.000Z"
-    },
-    {
-      "objectID": "51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "domain": "semafor.com",
-      "points": 1889,
-      "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
       "objectID": "50983207",
@@ -55,7 +55,7 @@
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery",
       "domain": "mistral.ai",
-      "points": 1591,
+      "points": 1592,
       "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
-      "points": 1326,
+      "points": 1327,
       "publishedAt": "2026-12-22T09:36:14.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
-      "points": 1267,
+      "points": 1271,
       "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
@@ -123,19 +123,11 @@
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
-      "objectID": "50960304",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
-      "domain": "anthropic.com",
-      "points": 827,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
-    },
-    {
       "objectID": "50999634",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
       "domain": "simonwillison.net",
-      "points": 720,
+      "points": 721,
       "publishedAt": "2026-12-22T00:09:39.000Z"
     },
     {
@@ -169,6 +161,14 @@
       "domain": "openai.com",
       "points": 586,
       "publishedAt": "2026-12-20T23:00:07.000Z"
+    },
+    {
+      "objectID": "51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "domain": "news.ycombinator.com",
+      "points": 573,
+      "publishedAt": "2026-12-23T19:26:21.000Z"
     }
   ]
 }
