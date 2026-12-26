@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T05:53:59.925Z",
-  "windowStart": "2026-12-19T05:53:59.925Z",
+  "fetchedAt": "2026-12-26T13:04:24.660Z",
+  "windowStart": "2026-12-19T13:04:24.660Z",
   "queries": [
     "AI",
     "LLM",
@@ -23,7 +23,7 @@
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
-      "points": 1907,
+      "points": 1961,
       "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
@@ -63,7 +63,7 @@
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
-      "points": 1327,
+      "points": 1329,
       "publishedAt": "2026-12-22T09:36:14.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
-      "points": 1271,
+      "points": 1275,
       "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
@@ -87,7 +87,7 @@
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
       "domain": "mutable.cc",
-      "points": 1239,
+      "points": 1240,
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
