@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T13:18:10.792Z",
-  "windowStart": "2026-12-20T13:18:10.792Z",
+  "fetchedAt": "2026-12-27T22:16:58.763Z",
+  "windowStart": "2026-12-20T22:16:58.763Z",
   "queries": [
     "AI",
     "LLM",
@@ -55,7 +55,7 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
-      "points": 1282,
+      "points": 1284,
       "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
@@ -71,7 +71,7 @@
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
-      "points": 1090,
+      "points": 1163,
       "publishedAt": "2026-12-26T16:19:19.000Z"
     },
     {
@@ -95,7 +95,7 @@
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
       "domain": "news.ycombinator.com",
-      "points": 858,
+      "points": 860,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -143,7 +143,7 @@
       "title": "Unexpected goal drift during use of an internal model",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
       "domain": "openai.com",
-      "points": 587,
+      "points": 588,
       "publishedAt": "2026-12-20T23:00:07.000Z"
     },
     {
@@ -167,7 +167,7 @@
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "url": "https://news.ycombinator.com/item?id=51020354",
       "domain": "news.ycombinator.com",
-      "points": 540,
+      "points": 541,
       "publishedAt": "2026-12-23T08:57:45.000Z"
     }
   ]
