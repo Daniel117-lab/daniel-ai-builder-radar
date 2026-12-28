@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T06:35:52.975Z",
-  "windowStart": "2026-12-21T06:35:52.975Z",
+  "fetchedAt": "2026-12-28T22:28:59.952Z",
+  "windowStart": "2026-12-21T22:28:59.952Z",
   "queries": [
     "AI",
     "LLM",
@@ -11,19 +11,35 @@
   ],
   "stories": [
     {
+      "objectID": "51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "domain": "twitter.com",
+      "points": 2744,
+      "publishedAt": "2026-12-28T02:32:15.000Z"
+    },
+    {
       "objectID": "51027595",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
-      "points": 2006,
+      "points": 2013,
       "publishedAt": "2026-12-23T19:17:45.000Z"
+    },
+    {
+      "objectID": "51086611",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "domain": "twitter.com",
+      "points": 1650,
+      "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
       "objectID": "51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery",
       "domain": "mistral.ai",
-      "points": 1595,
+      "points": 1596,
       "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
@@ -31,7 +47,7 @@
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
-      "points": 1333,
+      "points": 1334,
       "publishedAt": "2026-12-22T09:36:14.000Z"
     },
     {
@@ -47,7 +63,7 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
-      "points": 1285,
+      "points": 1287,
       "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
@@ -63,24 +79,8 @@
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
-      "points": 1179,
+      "points": 1198,
       "publishedAt": "2026-12-26T16:19:19.000Z"
-    },
-    {
-      "objectID": "50996047",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "domain": "commontraces.org",
-      "points": 947,
-      "publishedAt": "2026-12-21T19:52:37.000Z"
-    },
-    {
-      "objectID": "50991352",
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky",
-      "domain": "simmsreeve.com",
-      "points": 922,
-      "publishedAt": "2026-12-21T14:47:45.000Z"
     },
     {
       "objectID": "51000903",
@@ -91,20 +91,20 @@
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
-      "objectID": "51080837",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "domain": "twitter.com",
-      "points": 849,
-      "publishedAt": "2026-12-28T02:32:15.000Z"
-    },
-    {
       "objectID": "51016411",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "points": 841,
       "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
+      "objectID": "51083354",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "domain": "apnews.com",
+      "points": 761,
+      "publishedAt": "2026-12-28T07:39:31.000Z"
     },
     {
       "objectID": "50999634",
@@ -115,19 +115,19 @@
       "publishedAt": "2026-12-22T00:09:39.000Z"
     },
     {
-      "objectID": "50990681",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "domain": "openai.com",
-      "points": 651,
-      "publishedAt": "2026-12-21T13:58:01.000Z"
+      "objectID": "51079241",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "domain": "twitter.com",
+      "points": 581,
+      "publishedAt": "2026-12-27T23:05:55.000Z"
     },
     {
       "objectID": "51027707",
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "url": "https://news.ycombinator.com/item?id=51027707",
       "domain": "news.ycombinator.com",
-      "points": 576,
+      "points": 577,
       "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
@@ -135,7 +135,7 @@
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
-      "points": 541,
+      "points": 567,
       "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
@@ -159,7 +159,7 @@
       "title": "I do not consent to be governed by AI corporations",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
       "domain": "humanparadox.org",
-      "points": 507,
+      "points": 508,
       "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
@@ -167,7 +167,7 @@
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://adriankrebs.ch/hn-lab-sentiment",
       "domain": "adriankrebs.ch",
-      "points": 497,
+      "points": 498,
       "publishedAt": "2026-12-23T17:46:50.000Z"
     }
   ]
