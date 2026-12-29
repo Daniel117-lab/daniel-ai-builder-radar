@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T22:28:59.952Z",
-  "windowStart": "2026-12-21T22:28:59.952Z",
+  "fetchedAt": "2026-12-29T07:08:30.061Z",
+  "windowStart": "2026-12-22T07:08:30.061Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "domain": "twitter.com",
-      "points": 2744,
+      "points": 2982,
       "publishedAt": "2026-12-28T02:32:15.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
-      "points": 2013,
+      "points": 2014,
       "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "domain": "twitter.com",
-      "points": 1650,
+      "points": 1964,
       "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
@@ -55,7 +55,7 @@
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "domain": "news.ycombinator.com",
-      "points": 1314,
+      "points": 1315,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -67,28 +67,20 @@
       "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
-      "objectID": "51000839",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-      "domain": "mutable.cc",
-      "points": 1244,
-      "publishedAt": "2026-12-22T02:18:16.000Z"
-    },
-    {
       "objectID": "51062875",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
-      "points": 1198,
+      "points": 1201,
       "publishedAt": "2026-12-26T16:19:19.000Z"
     },
     {
-      "objectID": "51000903",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "domain": "news.ycombinator.com",
-      "points": 861,
-      "publishedAt": "2026-12-22T02:25:42.000Z"
+      "objectID": "51083354",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "domain": "apnews.com",
+      "points": 1002,
+      "publishedAt": "2026-12-28T07:39:31.000Z"
     },
     {
       "objectID": "51016411",
@@ -99,27 +91,11 @@
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
-      "objectID": "51083354",
-      "title": "US launches airstrikes on Cuba",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "domain": "apnews.com",
-      "points": 761,
-      "publishedAt": "2026-12-28T07:39:31.000Z"
-    },
-    {
-      "objectID": "50999634",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "domain": "simonwillison.net",
-      "points": 722,
-      "publishedAt": "2026-12-22T00:09:39.000Z"
-    },
-    {
       "objectID": "51079241",
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
       "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
       "domain": "twitter.com",
-      "points": 581,
+      "points": 613,
       "publishedAt": "2026-12-27T23:05:55.000Z"
     },
     {
@@ -135,7 +111,7 @@
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
-      "points": 567,
+      "points": 569,
       "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
@@ -169,6 +145,30 @@
       "domain": "adriankrebs.ch",
       "points": 498,
       "publishedAt": "2026-12-23T17:46:50.000Z"
+    },
+    {
+      "objectID": "51093899",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude?lang=en",
+      "domain": "edison-land.github.io",
+      "points": 481,
+      "publishedAt": "2026-12-28T20:39:57.000Z"
+    },
+    {
+      "objectID": "51053188",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "domain": "twitter.com",
+      "points": 480,
+      "publishedAt": "2026-12-25T19:58:31.000Z"
+    },
+    {
+      "objectID": "51032133",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "domain": "openai.com",
+      "points": 468,
+      "publishedAt": "2026-12-24T02:13:48.000Z"
     }
   ]
 }

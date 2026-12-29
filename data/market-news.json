@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T22:29:00.714Z",
-  "windowStart": "2026-12-25T22:29:00.714Z",
+  "fetchedAt": "2026-12-29T07:08:31.400Z",
+  "windowStart": "2026-12-26T07:08:31.400Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,102 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883248-20261229.htm",
+      "title": "日股升逾1%　全日高位收市",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883248-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-29T06:45:17.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883249-20261229.htm",
+      "title": "韓股反彈近2%收市",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883249-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-29T06:45:10.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883245-20261229.htm",
+      "title": "台股高收逾2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883245-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-29T06:25:21.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883242-20261229.htm",
+      "title": "恒指午市初段升逾200點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883242-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-29T05:15:19.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883234-20261229.htm",
+      "title": "恒指半日升218點",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883234-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-29T04:17:04.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883230-20261229.htm",
+      "title": "內地股市半日上升",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883230-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-29T03:48:44.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883222-20261229.htm",
+      "title": "日股半日升逾1%　指數重返60000點關口",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883222-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-29T03:00:13.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883214-20261229.htm",
+      "title": "滬深股市初段窄幅上落",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883214-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-29T01:48:41.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm",
+      "title": "恒指競價時段升168點　兩隻新股掛牌高開",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-29T01:28:20.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883209-20261229.htm",
+      "title": "台股初段升約1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883209-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-29T01:09:35.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm",
+      "title": "日韓股市初段升近1%或以上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-29T00:27:25.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883198-20261229.htm",
+      "title": "港股ADR與本港收市比較個別發展",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883198-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-28T22:33:21.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1883190-20261229.htm",
       "title": "德法股市收市上升　英股休市",
