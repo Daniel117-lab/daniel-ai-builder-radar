@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T07:08:31.400Z",
-  "windowStart": "2026-12-26T07:08:31.400Z",
+  "fetchedAt": "2026-12-29T19:58:12.052Z",
+  "windowStart": "2026-12-26T19:58:12.052Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,30 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883306-20261229.htm",
+      "title": "美股初段變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883306-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-29T14:59:58.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883264-20261229.htm",
+      "title": "港股高收112點　重磅金融股造好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883264-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-29T08:30:36.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm",
+      "title": "滬深股市收市上升",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-29T07:40:07.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1883248-20261229.htm",
       "title": "日股升逾1%　全日高位收市",
