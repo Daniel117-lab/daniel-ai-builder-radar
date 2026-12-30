@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T19:58:11.549Z",
-  "windowStart": "2026-12-22T19:58:11.549Z",
+  "fetchedAt": "2026-12-30T06:28:56.856Z",
+  "windowStart": "2026-12-23T06:28:56.856Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "domain": "twitter.com",
-      "points": 3056,
+      "points": 3073,
       "publishedAt": "2026-12-28T02:32:15.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "domain": "twitter.com",
-      "points": 2036,
+      "points": 2049,
       "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
@@ -47,7 +47,7 @@
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
-      "points": 1205,
+      "points": 1207,
       "publishedAt": "2026-12-26T16:19:19.000Z"
     },
     {
@@ -55,56 +55,56 @@
       "title": "US launches airstrikes on Cuba",
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
-      "points": 1139,
+      "points": 1150,
       "publishedAt": "2026-12-28T07:39:31.000Z"
-    },
-    {
-      "objectID": "51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "domain": "news.ycombinator.com",
-      "points": 841,
-      "publishedAt": "2026-12-23T00:28:03.000Z"
-    },
-    {
-      "objectID": "51079241",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "domain": "twitter.com",
-      "points": 627,
-      "publishedAt": "2026-12-27T23:05:55.000Z"
     },
     {
       "objectID": "51102198",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
-      "points": 612,
+      "points": 704,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
-      "objectID": "51027707",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "domain": "news.ycombinator.com",
-      "points": 577,
-      "publishedAt": "2026-12-23T19:26:21.000Z"
-    },
-    {
-      "objectID": "51072023",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://nippon.com/en/articles/-/58275",
-      "domain": "nippon.com",
-      "points": 571,
-      "publishedAt": "2026-12-27T09:16:39.000Z"
+      "objectID": "51107845",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "domain": "osano.ai",
+      "points": 678,
+      "publishedAt": "2026-12-29T18:35:08.000Z"
     },
     {
       "objectID": "51101985",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "domain": "theverge.com",
-      "points": 553,
+      "points": 642,
       "publishedAt": "2026-12-29T11:12:53.000Z"
+    },
+    {
+      "objectID": "51079241",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "domain": "twitter.com",
+      "points": 631,
+      "publishedAt": "2026-12-27T23:05:55.000Z"
+    },
+    {
+      "objectID": "51072023",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://nippon.com/en/articles/-/58275",
+      "domain": "nippon.com",
+      "points": 580,
+      "publishedAt": "2026-12-27T09:16:39.000Z"
+    },
+    {
+      "objectID": "51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "domain": "news.ycombinator.com",
+      "points": 578,
+      "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
       "objectID": "51020354",
@@ -115,20 +115,20 @@
       "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
+      "objectID": "51093899",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude?lang=en",
+      "domain": "edison-land.github.io",
+      "points": 530,
+      "publishedAt": "2026-12-28T20:39:57.000Z"
+    },
+    {
       "objectID": "51042083",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "url": "https://github.com/openai/codex/issues/70477",
       "domain": "github.com",
       "points": 529,
       "publishedAt": "2026-12-24T20:02:13.000Z"
-    },
-    {
-      "objectID": "51093899",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude?lang=en",
-      "domain": "edison-land.github.io",
-      "points": 525,
-      "publishedAt": "2026-12-28T20:39:57.000Z"
     },
     {
       "objectID": "51026332",
@@ -155,20 +155,20 @@
       "publishedAt": "2026-12-24T02:13:48.000Z"
     },
     {
+      "objectID": "51098769",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "domain": "emeraldbook.org",
+      "points": 464,
+      "publishedAt": "2026-12-29T04:13:21.000Z"
+    },
+    {
       "objectID": "51043148",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
       "domain": "calif.io",
       "points": 456,
       "publishedAt": "2026-12-24T21:42:31.000Z"
-    },
-    {
-      "objectID": "51098769",
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2",
-      "domain": "emeraldbook.org",
-      "points": 442,
-      "publishedAt": "2026-12-29T04:13:21.000Z"
     }
   ]
 }
