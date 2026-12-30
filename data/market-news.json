@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T06:28:59.462Z",
-  "windowStart": "2026-12-27T06:28:59.462Z",
+  "fetchedAt": "2026-12-30T19:32:38.454Z",
+  "windowStart": "2026-12-27T19:32:38.454Z",
   "markets": [
     {
       "id": "hk",
@@ -26,6 +26,54 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm",
+      "title": "美股初段變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm",
+      "source": "香港電台財經新聞",
+      "market": "us",
+      "publishedAt": "2026-12-30T15:00:32.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883428-20261230.htm",
+      "title": "日韓股市今年大幅波動　分析關注數據中心建設對明年AI行業影響",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883428-20261230.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-30T11:32:55.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm",
+      "title": "港股於期指結算日高收227點　汽車、消費及中資電訊股造好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm",
+      "source": "香港電台財經新聞",
+      "market": "hk",
+      "publishedAt": "2026-12-30T08:45:02.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm",
+      "title": "滬深股市收市變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm",
+      "source": "香港電台財經新聞",
+      "market": "cn",
+      "publishedAt": "2026-12-30T07:09:37.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm",
+      "title": "韓股今年最後交易日低收逾1%　全年累升近23%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-30T06:57:42.000Z"
+    },
+    {
+      "id": "https://news.rthk.hk/rthk/ch/component/k2/1883390-20261230.htm",
+      "title": "日股今年最後交易日升0.5%　全年累升逾21%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883390-20261230.htm",
+      "source": "香港電台財經新聞",
+      "market": "global",
+      "publishedAt": "2026-12-30T06:56:39.000Z"
+    },
     {
       "id": "https://news.rthk.hk/rthk/ch/component/k2/1883385-20261230.htm",
       "title": "台股高收約0.8%",

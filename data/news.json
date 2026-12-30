@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T06:28:56.856Z",
-  "windowStart": "2026-12-23T06:28:56.856Z",
+  "fetchedAt": "2026-12-30T19:32:37.461Z",
+  "windowStart": "2026-12-23T19:32:37.461Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "domain": "twitter.com",
-      "points": 3073,
+      "points": 3083,
       "publishedAt": "2026-12-28T02:32:15.000Z"
     },
     {
@@ -23,16 +23,8 @@
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "domain": "twitter.com",
-      "points": 2049,
+      "points": 2065,
       "publishedAt": "2026-12-28T12:36:17.000Z"
-    },
-    {
-      "objectID": "51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "domain": "semafor.com",
-      "points": 2014,
-      "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
       "objectID": "51036170",
@@ -55,31 +47,31 @@
       "title": "US launches airstrikes on Cuba",
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
-      "points": 1150,
+      "points": 1154,
       "publishedAt": "2026-12-28T07:39:31.000Z"
-    },
-    {
-      "objectID": "51102198",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "domain": "notebookcheck.net",
-      "points": 704,
-      "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
       "objectID": "51107845",
       "title": "Why Anthropic is a bad company",
       "url": "https://osano.ai/words/anthropic-is-evil",
       "domain": "osano.ai",
-      "points": 678,
+      "points": 764,
       "publishedAt": "2026-12-29T18:35:08.000Z"
+    },
+    {
+      "objectID": "51102198",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "domain": "notebookcheck.net",
+      "points": 718,
+      "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
       "objectID": "51101985",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "domain": "theverge.com",
-      "points": 642,
+      "points": 659,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -87,7 +79,7 @@
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
       "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
       "domain": "twitter.com",
-      "points": 631,
+      "points": 632,
       "publishedAt": "2026-12-27T23:05:55.000Z"
     },
     {
@@ -99,27 +91,11 @@
       "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
-      "objectID": "51027707",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "domain": "news.ycombinator.com",
-      "points": 578,
-      "publishedAt": "2026-12-23T19:26:21.000Z"
-    },
-    {
-      "objectID": "51020354",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
-      "points": 541,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
-    },
-    {
       "objectID": "51093899",
       "title": "Fraude – Anthropic Wall of Shame",
       "url": "https://edison-land.github.io/fraude?lang=en",
       "domain": "edison-land.github.io",
-      "points": 530,
+      "points": 534,
       "publishedAt": "2026-12-28T20:39:57.000Z"
     },
     {
@@ -131,20 +107,20 @@
       "publishedAt": "2026-12-24T20:02:13.000Z"
     },
     {
-      "objectID": "51026332",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://adriankrebs.ch/hn-lab-sentiment",
-      "domain": "adriankrebs.ch",
-      "points": 500,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
-    },
-    {
       "objectID": "51053188",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "domain": "twitter.com",
       "points": 480,
       "publishedAt": "2026-12-25T19:58:31.000Z"
+    },
+    {
+      "objectID": "51098769",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "domain": "emeraldbook.org",
+      "points": 470,
+      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "objectID": "51032133",
@@ -155,20 +131,44 @@
       "publishedAt": "2026-12-24T02:13:48.000Z"
     },
     {
-      "objectID": "51098769",
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2",
-      "domain": "emeraldbook.org",
-      "points": 464,
-      "publishedAt": "2026-12-29T04:13:21.000Z"
-    },
-    {
       "objectID": "51043148",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
       "domain": "calif.io",
       "points": 456,
       "publishedAt": "2026-12-24T21:42:31.000Z"
+    },
+    {
+      "objectID": "51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "domain": "epoch.ai",
+      "points": 437,
+      "publishedAt": "2026-12-27T13:29:24.000Z"
+    },
+    {
+      "objectID": "51086663",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "domain": "somebodygpt.com",
+      "points": 401,
+      "publishedAt": "2026-12-28T12:39:41.000Z"
+    },
+    {
+      "objectID": "51036911",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://reddit.com/r/codex/s/Tgrc4tzo4a",
+      "domain": "reddit.com",
+      "points": 360,
+      "publishedAt": "2026-12-24T12:47:51.000Z"
+    },
+    {
+      "objectID": "51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "domain": "news.ycombinator.com",
+      "points": 352,
+      "publishedAt": "2026-12-25T15:34:21.000Z"
     }
   ]
 }
