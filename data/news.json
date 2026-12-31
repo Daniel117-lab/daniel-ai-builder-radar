@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T19:32:37.461Z",
-  "windowStart": "2026-12-23T19:32:37.461Z",
+  "fetchedAt": "2026-12-31T06:23:20.647Z",
+  "windowStart": "2026-12-24T06:23:20.647Z",
   "queries": [
     "AI",
     "LLM",
@@ -15,7 +15,7 @@
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "domain": "twitter.com",
-      "points": 3083,
+      "points": 3087,
       "publishedAt": "2026-12-28T02:32:15.000Z"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "domain": "twitter.com",
-      "points": 2065,
+      "points": 2070,
       "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
-      "points": 1287,
+      "points": 1288,
       "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
-      "points": 1207,
+      "points": 1208,
       "publishedAt": "2026-12-26T16:19:19.000Z"
     },
     {
@@ -47,15 +47,23 @@
       "title": "US launches airstrikes on Cuba",
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
-      "points": 1154,
+      "points": 1156,
       "publishedAt": "2026-12-28T07:39:31.000Z"
+    },
+    {
+      "objectID": "51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://jonathanlhuang.com/llms",
+      "domain": "jonathanlhuang.com",
+      "points": 909,
+      "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
       "objectID": "51107845",
       "title": "Why Anthropic is a bad company",
       "url": "https://osano.ai/words/anthropic-is-evil",
       "domain": "osano.ai",
-      "points": 764,
+      "points": 780,
       "publishedAt": "2026-12-29T18:35:08.000Z"
     },
     {
@@ -63,7 +71,7 @@
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
-      "points": 718,
+      "points": 722,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -71,7 +79,7 @@
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "domain": "theverge.com",
-      "points": 659,
+      "points": 662,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -95,7 +103,7 @@
       "title": "Fraude – Anthropic Wall of Shame",
       "url": "https://edison-land.github.io/fraude?lang=en",
       "domain": "edison-land.github.io",
-      "points": 534,
+      "points": 535,
       "publishedAt": "2026-12-28T20:39:57.000Z"
     },
     {
@@ -105,6 +113,14 @@
       "domain": "github.com",
       "points": 529,
       "publishedAt": "2026-12-24T20:02:13.000Z"
+    },
+    {
+      "objectID": "51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "domain": "nytimes.com",
+      "points": 499,
+      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "objectID": "51053188",
@@ -119,16 +135,8 @@
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
       "url": "https://emeraldbook.org/news/dec-2526-2",
       "domain": "emeraldbook.org",
-      "points": 470,
+      "points": 474,
       "publishedAt": "2026-12-29T04:13:21.000Z"
-    },
-    {
-      "objectID": "51032133",
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "domain": "openai.com",
-      "points": 468,
-      "publishedAt": "2026-12-24T02:13:48.000Z"
     },
     {
       "objectID": "51043148",
@@ -143,7 +151,7 @@
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "domain": "epoch.ai",
-      "points": 437,
+      "points": 438,
       "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
@@ -155,20 +163,12 @@
       "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
-      "objectID": "51036911",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://reddit.com/r/codex/s/Tgrc4tzo4a",
+      "objectID": "51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
       "domain": "reddit.com",
-      "points": 360,
-      "publishedAt": "2026-12-24T12:47:51.000Z"
-    },
-    {
-      "objectID": "51050528",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "domain": "news.ycombinator.com",
-      "points": 352,
-      "publishedAt": "2026-12-25T15:34:21.000Z"
+      "points": 381,
+      "publishedAt": "2026-12-31T01:14:32.000Z"
     }
   ]
 }
